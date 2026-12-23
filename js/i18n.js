@@ -110,7 +110,7 @@ window.I18N_EN = {
   "price.cta": "Start your free trial",
   "price.i1": "24/7 AI website chat, in English and Romanian",
   "price.cap": "conversations a month included",
-  "price.conv": "One conversation is one visitor and up to 10 of their messages. Above the limit the assistant keeps answering. A hundred extra conversations cost",
+  "price.conv": "One conversation is one visitor and up to 10 of their messages. Above the limit the assistant keeps answering. Each started block of 100 extra conversations costs",
   "price.i3": "Booking requests that you confirm",
   "price.i4": "Full setup done for you",
   "price.i5": "An email with the details of each booking request",
