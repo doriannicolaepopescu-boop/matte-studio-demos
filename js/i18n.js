@@ -11,6 +11,7 @@ window.I18N_EN = {
   "nav.demo": "Demo",
   "nav.pricing": "Pricing",
   "nav.faq": "FAQ",
+  "nav.work": "Portfolio",
   "nav.cta": "Start free",
 
   "hero.eyebrow": "Automated front desk for local businesses",
