@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="meta.title">Recepționer AI — Niciun client pierdut, 24/7</title>
+  <meta name="description" data-i18n-attr="content:meta.description" content="Chat pe site care răspunde și face programări 24/7, plus SMS automat când pierdeți un apel. Pentru clinici, saloane, service-uri și afaceri locale.">
+  <meta property="og:title" content="Recepționer AI — Matte Studio">
+  <meta property="og:description" content="Chat pe site 24/7 care face programări + SMS automat la apel pierdut.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/config.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="a11y.skip">Sari la conținut</a>
+
+  <header class="topbar" id="top">
+    <div class="wrap topbar__inner">
+      <a class="brand" href="#top" aria-label="Recepționer AI">
+        <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="currentColor"/><path d="M9 20.5c0-4.7 3.1-8.5 7-8.5s7 3.8 7 8.5" fill="none" stroke="var(--paper)" stroke-width="2.4" stroke-linecap="round"/><circle cx="16" cy="9" r="2" fill="var(--signal)"/><path d="M7 22.5h18" stroke="var(--paper)" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="brand__name" data-i18n="brand.name">Recepționer AI</span>
+      </a>
+      <nav class="nav" aria-label="Principal" data-i18n-attr="aria-label:nav.label">
+        <a href="#cum" data-i18n="nav.how">Cum funcționează</a>
+        <a href="#domenii" data-i18n="nav.niches">Domenii</a>
+        <a href="#demo" data-i18n="nav.demo">Demo</a>
+        <a href="#preturi" data-i18n="nav.pricing">Prețuri</a>
+        <a href="#intrebari" data-i18n="nav.faq">Întrebări</a>
+      </nav>
+      <div class="topbar__actions">
+        <div class="lang" role="group" aria-label="Limba / Language">
+          <button type="button" class="lang__btn" data-lang="ro" aria-pressed="true">RO</button>
+          <button type="button" class="lang__btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <a class="btn btn--ink btn--sm" href="#contact" data-i18n="nav.cta">Începe gratuit</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="wrap hero__grid">
+        <div class="hero__copy">
+          <p class="eyebrow"><span class="dot dot--live"></span><span data-i18n="hero.eyebrow">Recepție automată pentru afaceri locale</span></p>
+          <h1 class="hero__title" data-i18n-html="hero.title">Niciun client <em>pierdut.</em><br>Nici noaptea, nici când aveți mâinile ocupate.</h1>
+          <p class="hero__lede" data-i18n="hero.lede">Recepționer AI răspunde pe site-ul dumneavoastră 24/7 și face programări direct în calendar. Iar când pierdeți un apel, clientul primește imediat un SMS care continuă conversația — înainte să sune la concurență.</p>
+          <div class="hero__ctas">
+            <a class="btn btn--signal" href="#contact" data-i18n="hero.cta1">Încearcă 14 zile gratuit</a>
+            <a class="btn btn--ghost" href="#demo" data-i18n="hero.cta2">Vezi demo-ul live →</a>
+          </div>
+          <ul class="hero__facts">
+            <li><strong>24/7</strong><span data-i18n="hero.f1">răspunde pe site, și în weekend</span></li>
+            <li><strong data-i18n="hero.f2n">SMS</strong><span data-i18n="hero.f2">trimis automat la fiecare apel ratat</span></li>
+            <li><strong data-i18n="hero.f3n">48h</strong><span data-i18n="hero.f3">de la discuție la primul client preluat</span></li>
+          </ul>
+        </div>
+
+        <div class="hero__visual" aria-hidden="true">
+          <div class="phone">
+            <div class="phone__bar"><span>14:32</span><span class="phone__notch"></span><span>●●●</span></div>
+            <div class="phone__screen">
+              <div class="call-missed msg-in" style="--d:0.2s">
+                <span class="call-missed__icon">↙</span>
+                <div><b data-i18n="demo.missed">Apel nerăspuns</b><small>+40 7•• ••• 218 · 14:31</small></div>
+              </div>
+              <p class="stamp msg-in" style="--d:0.9s" data-i18n="demo.stamp">SMS trimis automat · acum</p>
+              <div class="bubble bubble--out msg-in" style="--d:1.2s" data-i18n="demo.b1">Bună ziua! Sunteți la Clinica DentArt. Am văzut că ați sunat — vă pot ajuta eu cu o programare?</div>
+              <div class="bubble bubble--in msg-in" style="--d:2.4s" data-i18n="demo.b2">Da, pentru un detartraj, joi dacă se poate</div>
+              <div class="bubble bubble--out msg-in" style="--d:3.4s" data-i18n="demo.b3">Joi avem liber la 10:30 sau 16:00. Care vă convine?</div>
+              <div class="bubble bubble--in msg-in" style="--d:4.4s" data-i18n="demo.b4">16:00</div>
+              <div class="booked msg-in" style="--d:5.3s">
+                <span class="booked__check">✓</span>
+                <div><b data-i18n="demo.booked">Programare confirmată</b><small data-i18n="demo.bookedSub">Joi, 16:00 · Detartraj · adăugat în calendar</small></div>
+              </div>
+            </div>
+          </div>
+          <div class="ticket">
+            <span class="ticket__label" data-i18n="demo.ticketLabel">Rezumat trimis clinicii</span>
+            <span class="ticket__line" data-i18n="demo.ticket">Pacient nou · detartraj · joi 16:00 · a sunat în timpul unei proceduri</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROBLEM STRIP -->
+    <section class="strip">
+      <div class="wrap strip__inner">
+        <p data-i18n-html="strip.text">Când nu răspundeți, clientul nu lasă mesaj. <em>Sună la următorul din listă.</em></p>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="section" id="cum">
+      <div class="wrap">
+        <header class="section__head">
+          <p class="kicker">01 — <span data-i18n="how.kicker">Cum funcționează</span></p>
+          <h2 data-i18n="how.title">Trei pași. Noi facem partea grea.</h2>
+        </header>
+        <ol class="steps">
+          <li class="step">
+            <span class="step__num">1</span>
+            <h3 data-i18n="how.s1t">Ne spuneți cum lucrați</h3>
+            <p data-i18n="how.s1p">Servicii, prețuri, program, întrebări frecvente și calendarul folosit. O discuție de 30 de minute e suficientă — restul îl configurăm noi.</p>
+          </li>
+          <li class="step">
+            <span class="step__num">2</span>
+            <h3 data-i18n="how.s2t">Îl pornim pe site și pe telefon</h3>
+            <p data-i18n="how.s2p">Adăugăm un rând de cod pe site pentru chat și activăm SMS-ul automat pentru apelurile nepreluate. Numărul dumneavoastră rămâne același.</p>
+          </li>
+          <li class="step">
+            <span class="step__num">3</span>
+            <h3 data-i18n="how.s3t">Primiți programări, nu bilețele</h3>
+            <p data-i18n="how.s3p">Clienții sunt programați direct în calendar, iar dumneavoastră primiți un rezumat clar al fiecărei conversații. Când ceva cere un om, vă anunțăm imediat.</p>
+          </li>
+        </ol>
+
+        <div class="duo">
+          <article class="feature">
+            <p class="feature__tag" data-i18n="feat.chatTag">Pe site</p>
+            <h3 data-i18n="feat.chatT">Chat care chiar răspunde</h3>
+            <p data-i18n="feat.chatP">Învățat pe serviciile, prețurile și regulile afacerii dumneavoastră. Răspunde politicos, în română sau engleză, propune ore libere și confirmă programarea.</p>
+            <ul class="ticks">
+              <li data-i18n="feat.chat1">Răspunsuri în câteva secunde, la orice oră</li>
+              <li data-i18n="feat.chat2">Programare directă în calendar</li>
+              <li data-i18n="feat.chat3">Preia datele de contact când clientul nu e gata</li>
+            </ul>
+          </article>
+          <article class="feature feature--dark">
+            <p class="feature__tag" data-i18n="feat.smsTag">La telefon</p>
+            <h3 data-i18n="feat.smsT">SMS automat la apel pierdut</h3>
+            <p data-i18n="feat.smsP">Sunteți la un client, la volan sau e după program? Cine a sunat primește în câteva secunde un SMS și poate face programarea prin mesaj.</p>
+            <ul class="ticks">
+              <li data-i18n="feat.sms1">Fără aplicație de instalat pentru client</li>
+              <li data-i18n="feat.sms2">Mesaj personalizat cu numele afacerii</li>
+              <li data-i18n="feat.sms3">Vedeți toate conversațiile într-un singur loc</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- NICHES -->
+    <section class="section section--tint" id="domenii">
+      <div class="wrap">
+        <header class="section__head">
+          <p class="kicker">02 — <span data-i18n="niches.kicker">Domenii</span></p>
+          <h2 data-i18n="niches.title">Construit pentru afaceri care trăiesc din programări.</h2>
+          <p class="section__lede" data-i18n="niches.lede">Fiecare domeniu are întrebările lui. Pornim de la un model pregătit pentru industria dumneavoastră.</p>
+        </header>
+        <ul class="niches">
+          <li class="niche"><span class="niche__ico">01</span><h3 data-i18n="n.dental">Clinici stomatologice</h3><p class="niche__q" data-i18n="n.dentalQ">„Cât costă un implant și când aveți liber?”</p></li>
+          <li class="niche"><span class="niche__ico">02</span><h3 data-i18n="n.medspa">Clinici estetice / Med spa</h3><p class="niche__q" data-i18n="n.medspaQ">„Faceți botox sâmbăta? Care e prețul pe zonă?”</p></li>
+          <li class="niche"><span class="niche__ico">03</span><h3 data-i18n="n.salon">Saloane de înfrumusețare</h3><p class="niche__q" data-i18n="n.salonQ">„Are Andreea liber mâine pentru vopsit?”</p></li>
+          <li class="niche"><span class="niche__ico">04</span><h3 data-i18n="n.auto">Service auto</h3><p class="niche__q" data-i18n="n.autoQ">„Pot aduce mașina la ITP și schimb de ulei vineri?”</p></li>
+          <li class="niche"><span class="niche__ico">05</span><h3 data-i18n="n.vet">Cabinete veterinare</h3><p class="niche__q" data-i18n="n.vetQ">„Pisica nu mănâncă de ieri, mă puteți primi azi?”</p></li>
+          <li class="niche"><span class="niche__ico">06</span><h3 data-i18n="n.trades">Instalatori, HVAC, meseriași</h3><p class="niche__q" data-i18n="n.tradesQ">„Mi s-a oprit centrala. Puteți veni astăzi?”</p></li>
+          <li class="niche"><span class="niche__ico">07</span><h3 data-i18n="n.law">Cabinete de avocatură</h3><p class="niche__q" data-i18n="n.lawQ">„Aș avea nevoie de o consultație pentru un divorț.”</p></li>
+          <li class="niche niche--cta"><h3 data-i18n="n.other">Alt domeniu?</h3><p data-i18n="n.otherP">Dacă primiți clienți pe bază de programare, probabil vă putem ajuta.</p><a href="#contact" class="link" data-i18n="n.otherCta">Scrieți-ne →</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- LIVE DEMO -->
+    <section class="section" id="demo">
+      <div class="wrap demo">
+        <div class="demo__copy">
+          <p class="kicker">03 — <span data-i18n="demoSec.kicker">Demo live</span></p>
+          <h2 data-i18n="demoSec.title">Vorbiți cu el. Chiar acum.</h2>
+          <p data-i18n="demoSec.p">Acesta este asistentul unei clinici fictive. Întrebați-l de prețuri, program sau cereți o programare — exact ce ar face clienții dumneavoastră.</p>
+          <ul class="prompts">
+            <li><button type="button" class="chip" data-i18n="demoSec.c1">Cât costă o consultație?</button></li>
+            <li><button type="button" class="chip" data-i18n="demoSec.c2">Aveți liber sâmbătă?</button></li>
+            <li><button type="button" class="chip" data-i18n="demoSec.c3">Vreau o programare mâine</button></li>
+          </ul>
+          <p class="fineprint" data-i18n="demoSec.note">Demo-ul folosește date fictive. Nu introduceți informații personale reale.</p>
+        </div>
+
+        <div class="demo__frame">
+          <div class="demo__chrome"><span></span><span></span><span></span><code>clinica-demo.ro</code></div>
+          <!--
+            ================= LIVE DEMO SLOT =================
+            Set window.RECEPTIONIST_CONFIG.demoWidget in js/config.js
+            (script src + data attributes) and main.js will inject the
+            widget into #demo-widget-slot. Or paste the embed <script>
+            directly inside the slot below.
+            ===================================================
+          -->
+          <div id="demo-widget-slot" class="demo__slot" data-state="placeholder">
+            <div class="demo__placeholder">
+              <div class="bubble bubble--out" data-i18n="demoSec.ph1">Bună! Sunt asistentul Clinicii Demo. Cu ce vă pot ajuta?</div>
+              <div class="bubble bubble--in" data-i18n="demoSec.ph2">Aveți liber sâmbătă dimineață?</div>
+              <div class="bubble bubble--out typing"><i></i><i></i><i></i></div>
+              <p class="demo__badge" data-i18n="demoSec.pending">Widget-ul live se conectează aici</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING -->
+    <section class="section section--ink" id="preturi">
+      <div class="wrap">
+        <header class="section__head">
+          <p class="kicker">04 — <span data-i18n="price.kicker">Prețuri</span></p>
+          <h2 data-i18n="price.title">Un singur plan. Tot ce aveți nevoie.</h2>
+          <p class="section__lede" data-i18n="price.lede">Mai puțin decât costă un singur client pierdut pe lună, în majoritatea domeniilor.</p>
+        </header>
+
+        <div class="region" role="tablist" aria-label="Regiune" data-i18n-attr="aria-label:price.region">
+          <button type="button" role="tab" class="region__btn" data-region="ro" aria-selected="true" data-i18n="price.ro">România</button>
+          <button type="button" role="tab" class="region__btn" data-region="eu" aria-selected="false" data-i18n="price.eu">Uniunea Europeană</button>
+          <button type="button" role="tab" class="region__btn" data-region="uk" aria-selected="false" data-i18n="price.uk">Regatul Unit</button>
+          <button type="button" role="tab" class="region__btn" data-region="us" aria-selected="false" data-i18n="price.us">SUA</button>
+        </div>
+
+        <div class="plan">
+          <div class="plan__main">
+            <p class="plan__trial"><span data-i18n="price.trialTag">Pentru primii clienți</span> · <b data-i18n="price.trial">14 zile gratuit</b></p>
+            <div class="plan__prices">
+              <div class="plan__price">
+                <span class="plan__amount" data-price="monthly">199 lei</span>
+                <span class="plan__unit" data-i18n="price.perMonth">/ lună</span>
+              </div>
+              <div class="plan__setup">
+                <span data-i18n="price.plus">+</span>
+                <span class="plan__setupAmount" data-price="setup">990 lei</span>
+                <span data-i18n="price.setup">configurare, plătită o singură dată</span>
+              </div>
+            </div>
+            <p class="plan__note" data-i18n="price.vat">Prețuri finale: firma nu este plătitoare de TVA.</p>
+            <a class="btn btn--signal btn--block" href="#contact" data-i18n="price.cta">Începe perioada de probă</a>
+          </div>
+          <ul class="plan__list ticks ticks--light">
+            <li data-i18n="price.i1">Chat AI pe site, 24/7, în română și engleză</li>
+            <li data-i18n="price.i2">SMS automat la apelurile pierdute</li>
+            <li data-i18n="price.i3">Programări directe în calendar</li>
+            <li data-i18n="price.i4">Configurare completă făcută de noi</li>
+            <li data-i18n="price.i5">Rezumat pe email pentru fiecare conversație</li>
+            <li data-i18n="price.i6">Ajustări lunare ale răspunsurilor, incluse</li>
+            <li data-i18n="price.i7">Suport direct de la oameni reali</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="intrebari">
+      <div class="wrap faq">
+        <header class="section__head faq__head">
+          <p class="kicker">05 — <span data-i18n="faq.kicker">Întrebări</span></p>
+          <h2 data-i18n="faq.title">Întrebări frecvente</h2>
+          <p class="section__lede" data-i18n-html="faq.lede">Nu găsiți răspunsul? <a href="#contact" class="link">Scrieți-ne</a> — răspundem în aceeași zi lucrătoare.</p>
+        </header>
+        <div class="faq__list">
+          <details><summary data-i18n="faq.q1">Trebuie să schimb numărul de telefon?</summary><p data-i18n="faq.a1">Nu. Păstrați numărul actual. Configurăm redirecționarea apelurilor nepreluate astfel încât clientul să primească SMS-ul automat, fără ca dumneavoastră să schimbați ceva în felul în care lucrați.</p></details>
+          <details><summary data-i18n="faq.q2">Ce se întâmplă dacă asistentul nu știe un răspuns?</summary><p data-i18n="faq.a2">Nu inventează. Spune politicos că verifică, preia datele clientului și vă anunță imediat, ca să reveniți dumneavoastră.</p></details>
+          <details><summary data-i18n="faq.q3">Cu ce calendar funcționează?</summary><p data-i18n="faq.a3">Google Calendar, Outlook și cele mai folosite aplicații de programări. Dacă folosiți altceva, ne uităm împreună la discuția inițială.</p></details>
+          <details><summary data-i18n="faq.q4">Funcționează pe site-ul meu?</summary><p data-i18n="faq.a4">Da, pe orice site unde se poate adăuga un rând de cod: WordPress, Wix, Shopify, Webflow sau un site făcut la comandă. Vă ajutăm noi cu instalarea.</p></details>
+          <details><summary data-i18n="faq.q5">Cum stăm cu GDPR și datele clienților?</summary><p data-i18n="faq.a5">Colectăm doar datele necesare programării, le folosim doar pentru afacerea dumneavoastră și semnăm un acord de prelucrare a datelor (DPA) la începerea colaborării.</p></details>
+          <details><summary data-i18n="faq.q6">Ce include perioada de probă de 14 zile?</summary><p data-i18n="faq.a6">Totul: configurare, chat pe site și SMS la apel pierdut. Dacă după 14 zile nu vreți să continuați, nu plătiți nimic. Oferta este disponibilă pentru primii clienți.</p></details>
+          <details><summary data-i18n="faq.q7">Pot anula oricând?</summary><p data-i18n="faq.a7">Da. Abonamentul este lunar, fără contract pe termen lung. Taxa de configurare se plătește o singură dată.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section section--tint" id="contact">
+      <div class="wrap contact">
+        <div class="contact__copy">
+          <p class="kicker">06 — <span data-i18n="contact.kicker">Contact</span></p>
+          <h2 data-i18n="contact.title">Hai să vedem câți clienți vă scapă.</h2>
+          <p data-i18n="contact.p">Lăsați-ne câteva detalii și vă sunăm pentru o discuție de 20 de minute. Fără prezentări lungi: vă arătăm asistentul configurat pe afacerea dumneavoastră.</p>
+          <ul class="contact__points">
+            <li data-i18n="contact.pt1">Răspundem în aceeași zi lucrătoare</li>
+            <li data-i18n="contact.pt2">Pornire în aproximativ 48 de ore</li>
+            <li data-i18n="contact.pt3">14 zile gratuit pentru primii clienți</li>
+          </ul>
+        </div>
+
+        <form class="form" id="lead-form" novalidate>
+          <div class="form__row">
+            <label class="field"><span data-i18n="form.name">Nume</span><input name="name" autocomplete="name" required></label>
+            <label class="field"><span data-i18n="form.business">Afacere</span><input name="business" autocomplete="organization" required></label>
+          </div>
+          <div class="form__row">
+            <label class="field"><span data-i18n="form.email">Email</span><input name="email" type="email" autocomplete="email" required></label>
+            <label class="field"><span data-i18n="form.phone">Telefon</span><input name="phone" type="tel" autocomplete="tel" required></label>
+          </div>
+          <div class="form__row">
+            <label class="field"><span data-i18n="form.niche">Domeniu</span>
+              <select name="niche" required>
+                <option value="" data-i18n="form.choose">Alegeți…</option>
+                <option value="dental" data-i18n="n.dental">Clinici stomatologice</option>
+                <option value="medspa" data-i18n="n.medspa">Clinici estetice / Med spa</option>
+                <option value="salon" data-i18n="n.salon">Saloane de înfrumusețare</option>
+                <option value="auto" data-i18n="n.auto">Service auto</option>
+                <option value="vet" data-i18n="n.vet">Cabinete veterinare</option>
+                <option value="trades" data-i18n="n.trades">Instalatori, HVAC, meseriași</option>
+                <option value="law" data-i18n="n.law">Cabinete de avocatură</option>
+                <option value="other" data-i18n="form.other">Altul</option>
+              </select>
+            </label>
+            <label class="field"><span data-i18n="form.time">Când vă putem suna?</span>
+              <select name="callback">
+                <option value="morning" data-i18n="form.morning">Dimineața (9–12)</option>
+                <option value="afternoon" data-i18n="form.afternoon">După-amiaza (12–17)</option>
+                <option value="evening" data-i18n="form.evening">Seara (17–19)</option>
+              </select>
+            </label>
+          </div>
+          <label class="field"><span data-i18n="form.msg">Mesaj (opțional)</span><textarea name="message" rows="3" data-i18n-attr="placeholder:form.msgPh" placeholder="Ex.: pierdem multe apeluri în timpul procedurilor"></textarea></label>
+          <label class="check"><input type="checkbox" name="consent" required><span data-i18n-html="form.consent">Sunt de acord ca Matte Studio SRL să mă contacteze în legătură cu această cerere, conform <a href="legal/confidentialitate.html" class="link">Politicii de confidențialitate</a>.</span></label>
+          <input type="text" name="company_website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <input type="hidden" name="lang" value="ro">
+          <input type="hidden" name="region" value="ro">
+          <button class="btn btn--signal btn--block" type="submit" data-i18n="form.submit">Programează discuția</button>
+          <p class="form__status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__grid">
+      <div class="footer__brand">
+        <p class="footer__logo">Recepționer AI</p>
+        <p data-i18n="footer.tag">Un produs Matte Studio. Recepție automată pentru afaceri care nu vor să mai piardă clienți.</p>
+      </div>
+      <div class="footer__legal">
+        <p><b>MATTE STUDIO S.R.L.</b></p>
+        <p><span data-i18n="footer.cui">CUI</span>: 48797255</p>
+        <p><span data-i18n="footer.reg">Nr. Reg. Com.</span>: J2023017343403</p>
+        <p><span data-i18n="footer.addr">Sediu social</span>: Șos. Olteniței nr. 254, bl. 151, sc. 3, et. 1, ap. 70, Sector 4, București, România</p>
+        <p data-i18n="footer.vat">Firma nu este plătitoare de TVA.</p>
+        <p><span data-i18n="footer.email">Email</span>: <a href="mailto:mattestudiosrl@gmail.com">mattestudiosrl@gmail.com</a></p>
+      </div>
+      <nav class="footer__links" aria-label="Legal">
+        <a href="legal/confidentialitate.html" data-i18n="footer.privacy">Politica de confidențialitate</a>
+        <a href="legal/termeni.html" data-i18n="footer.terms">Termeni și condiții</a>
+        <a href="legal/cookies.html" data-i18n="footer.cookies">Politica de cookies</a>
+        <a href="https://anpc.ro/ce-este-sal/" rel="noopener" target="_blank">ANPC – SAL</a>
+        <a href="https://ec.europa.eu/consumers/odr" rel="noopener" target="_blank" data-i18n="footer.sol">SOL – Soluționarea online a litigiilor</a>
+      </nav>
+    </div>
+    <div class="wrap footer__base">
+      <p>© <span id="year">2026</span> MATTE STUDIO S.R.L. <span data-i18n="footer.rights">Toate drepturile rezervate.</span></p>
+      <a href="#top" class="link" data-i18n="footer.top">Înapoi sus ↑</a>
+    </div>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
