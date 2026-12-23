@@ -241,6 +241,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .plan__setupAmount { color: var(--paper); font-weight: 600; }
 .plan__launch { margin: 14px 0 12px; color: var(--paper); font-size: 16px; }
 .plan__note { color: #8b8676; font-size: 13px; margin-bottom: 30px; }
+.plan__note:has(+ .plan__note) { margin-bottom: 8px; }
 .plan__main .btn { margin-top: auto; }
 .plan__list { padding: clamp(28px, 4vw, 52px); font-size: 17px; }
 .plan__list li:first-child { margin-top: 0; }

@@ -29,10 +29,10 @@ window.RECEPTIONIST_CONFIG = {
 
   /* Prices per region. Edit here; the page re-renders from this table. */
   pricing: {
-    ro: { currency: "RON", setup: 990, monthly: 199 },
-    eu: { currency: "EUR", setup: 450, monthly: 89 },
-    uk: { currency: "GBP", setup: 390, monthly: 79 },
-    us: { currency: "USD", setup: 490, monthly: 99 }
+    ro: { currency: "RON", setup: 990, monthly: 199, cap: 250, extra: 80 },
+    eu: { currency: "EUR", setup: 450, monthly: 89, cap: 400, extra: 12 },
+    uk: { currency: "GBP", setup: 390, monthly: 79, cap: 400, extra: 10 },
+    us: { currency: "USD", setup: 490, monthly: 99, cap: 400, extra: 12 }
   }
 };
 
