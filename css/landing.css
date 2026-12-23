@@ -1,0 +1,33 @@
+/* Opt-in landing pages: /audit/, /receptionist/ and their /ro/ variants. Loaded after styles.css. */
+.topbar { position: static; border-bottom-color: var(--line); }
+.topbar__actions { font-size: 15px; }
+.lp { padding: clamp(40px, 6vw, 84px) 0 clamp(56px, 7vw, 96px); }
+.lp__grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(36px, 5vw, 76px); align-items: start; }
+.lp h1 { font-family: var(--serif); font-size: clamp(44px, 6vw, 78px); line-height: 1; letter-spacing: -.02em; text-wrap: balance; }
+.lp h2 { font-family: var(--serif); font-size: clamp(32px, 4vw, 48px); line-height: 1.08; letter-spacing: -.01em; text-wrap: balance; }
+.lp__lede { margin-top: 22px; font-size: 20px; line-height: 1.5; color: var(--ink-2); max-width: 34em; }
+.lp__cta { margin-top: 28px; }
+.lp__cta--small { display: none; }
+.lp--line { border-top: 1px solid var(--line); }
+.lp .form { position: relative; }
+.lp .form h2 { font-size: clamp(28px, 3vw, 36px); }
+.lp .form .fineprint { margin: 0; font-size: 15px; color: var(--ink); }
+.lp .form .check { font-size: 15px; line-height: 1.5; }
+.lp .form .check input { width: 20px; height: 20px; margin-top: 1px; }
+.lp .demo__slot[data-state="live"] { height: 540px; }
+.facts { margin-top: 36px; border-top: 1px solid var(--ink); }
+.facts div { display: grid; grid-template-columns: 9.5em 1fr; gap: 6px 20px; padding: 15px 0; border-bottom: 1px solid var(--line); }
+.facts dt { font-weight: 600; }
+.facts dd { margin: 0; color: var(--ink-2); }
+.prices { width: 100%; border-collapse: collapse; margin-top: 28px; font-size: 18px; }
+.prices th, .prices td { text-align: left; padding: 15px 12px 15px 0; border-bottom: 1px solid var(--line); font-weight: 400; vertical-align: baseline; }
+.prices thead th { font-size: 14px; color: var(--muted); border-bottom-color: var(--ink); }
+.prices tbody th { font-weight: 600; }
+.prices .blank { border-bottom-color: var(--ink); }
+.prices td { white-space: nowrap; font-variant-numeric: tabular-nums; }
+.note { margin-top: 18px; color: var(--ink-2); max-width: 38em; }
+@media (max-width: 1020px) { .lp__grid { grid-template-columns: minmax(0, 1fr); } .lp__cta--small { display: block; } }
+@media (max-width: 480px) {
+  .facts div { grid-template-columns: 1fr; }
+  .prices { font-size: 16px; }
+}
