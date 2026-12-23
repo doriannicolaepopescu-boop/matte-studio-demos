@@ -63,6 +63,7 @@
     $all('[data-price="monthly"]').forEach(function (el) { el.textContent = money(p.monthly, p.currency); });
     $all('[data-price="setup"]').forEach(function (el) { el.textContent = money(p.setup, p.currency); });
     $all(".region__btn").forEach(function (b) { b.setAttribute("aria-selected", String(b.dataset.region === state.region)); });
+    $all("[data-region-only]").forEach(function (el) { el.hidden = el.dataset.regionOnly !== state.region; });
     var f = document.querySelector('#lead-form input[name="region"]'); if (f) f.value = state.region;
   }
 
