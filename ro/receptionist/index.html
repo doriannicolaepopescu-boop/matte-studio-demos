@@ -55,13 +55,14 @@
         <p class="note">Primii clienți au 14 zile gratuite. Plătiți configurarea doar dacă continuați și puteți renunța oricând. Nu adăugăm TVA, pentru că firma nu este plătitoare de TVA.</p>
       </div>
       <form class="form" id="optin" novalidate action="mailto:mattestudiosrl@gmail.com" method="post" enctype="text/plain"
-          data-subject="Recepționer AI" data-consent-version="receptionist-ro-2026-12-23" data-ok="Încă nu s-a trimis. Apăsați „Trimite” în aplicația de e-mail. Dacă nu s-a deschis, scrieți la mattestudiosrl@gmail.com."
-          data-err-website="Scrieți adresa site-ului, de exemplu exemplu.ro." data-err-email="Scrieți o adresă de e-mail validă." data-err-consent="Bifați căsuța ca să vă putem scrie.">
+          data-subject="Recepționer AI" data-consent-version="receptionist-ro-offers-2026-12-23" data-ok="Încă nu s-a trimis. Apăsați „Trimite” în aplicația de e-mail. Dacă nu s-a deschis, scrieți la mattestudiosrl@gmail.com."
+          data-err-website="Scrieți adresa site-ului, de exemplu exemplu.ro." data-err-email="Scrieți o adresă de e-mail validă.">
           <h2>Încercați-l pe site-ul dumneavoastră</h2>
           <label class="field"><span>Site-ul dumneavoastră</span><input name="website" type="text" inputmode="url" autocomplete="url" autocapitalize="none" spellcheck="false" placeholder="exemplu.ro" required></label>
           <label class="field"><span>E-mailul dumneavoastră</span><input name="email" type="email" autocomplete="email" required></label>
           <label class="field"><span>Ce doriți?</span><select name="request"><option>Perioada de probă gratuită</option><option>Un demo făcut pentru firma mea</option></select></label>
-          <label class="check"><input type="checkbox" name="consent" required><span>Sunt de acord ca Matte Studio SRL să mă contacteze pe e-mail în legătură cu această cerere și cu oferte similare. Îmi pot retrage acordul oricând, răspunzând STOP. Detalii în <a class="link" href="../../legal/confidentialitate.html#ro-form">politica de confidențialitate</a>.</span></label>
+          <label class="check"><input type="checkbox" name="offers" value="yes"><span>Opțional: sunt de acord ca Matte Studio SRL să îmi trimită pe e-mail și oferte pentru serviciile sale. Îmi pot retrage acordul oricând, răspunzând STOP.</span></label>
+          <p class="fineprint">Folosim datele ca să răspundem la această cerere. Primiți un răspuns indiferent dacă bifați sau nu căsuța. Detalii în <a class="link" href="../../legal/confidentialitate.html#ro-form">politica de confidențialitate</a>.</p>
           <button class="btn btn--signal btn--block" type="submit">Pregătiți e-mailul</button>
           <p class="fineprint">Cererea se trimite doar când apăsați „Trimite” în aplicația de e-mail. Butonul o deschide cu totul completat.</p>
           <p class="form__status" role="status" aria-live="polite"></p>
@@ -91,7 +92,7 @@
     <div class="wrap footer__base"><p>© 2026 MATTE STUDIO S.R.L. Toate drepturile rezervate.</p></div>
   </footer>
   <script src="../../js/source.js"></script>
-  <script src="../../js/optin.js"></script>
+  <script src="../../js/optin.js?v=2"></script>
   <script src="../../widget.js" data-client="exemplu-dental" data-mount="#demo-widget-slot" data-static="../../d/exemplu-dental/demo.json" data-demo="script" data-lang="ro" async></script>
 </body>
 </html>

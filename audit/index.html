@@ -43,12 +43,13 @@
         <p class="note">You get a short written list, most important problem first. It is free and you don't have to buy anything.</p>
       </div>
       <form class="form" id="optin" novalidate action="mailto:mattestudiosrl@gmail.com" method="post" enctype="text/plain"
-          data-subject="Free website audit" data-consent-version="audit-en-2026-12-23" data-ok="Not sent yet. Press send in your email app to finish. If it didn't open, write to mattestudiosrl@gmail.com."
-          data-err-website="Enter your website address, for example example.com." data-err-email="Enter a valid email address." data-err-consent="Tick the box so that we may write to you.">
+          data-subject="Free website audit" data-consent-version="audit-en-offers-2026-12-23" data-ok="Not sent yet. Press send in your email app to finish. If it didn't open, write to mattestudiosrl@gmail.com."
+          data-err-website="Enter your website address, for example example.com." data-err-email="Enter a valid email address.">
           <h2>Get your audit</h2>
           <label class="field"><span>Your website</span><input name="website" type="text" inputmode="url" autocomplete="url" autocapitalize="none" spellcheck="false" placeholder="example.com" required></label>
           <label class="field"><span>Your email</span><input name="email" type="email" autocomplete="email" required></label>
-          <label class="check"><input type="checkbox" name="consent" required><span>I agree that Matte Studio SRL may contact me by email about this audit and related offers. I can withdraw my consent at any time by replying STOP. Details are in the <a class="link" href="../legal/confidentialitate.html#en-form">privacy notice</a>.</span></label>
+          <label class="check"><input type="checkbox" name="offers" value="yes"><span>Optional: Matte Studio SRL may also email me offers for its services. I can withdraw my consent at any time by replying STOP.</span></label>
+          <p class="fineprint">We use your details to answer this request. You get your audit whether or not you tick the box. Details are in the <a class="link" href="../legal/confidentialitate.html#en-form">privacy notice</a>.</p>
           <button class="btn btn--signal btn--block" type="submit">Write the email</button>
           <p class="fineprint">Your request is sent only when you press send in your email app. The button opens it with everything filled in.</p>
           <p class="form__status" role="status" aria-live="polite"></p>
@@ -78,6 +79,6 @@
     <div class="wrap footer__base"><p>© 2026 MATTE STUDIO S.R.L. All rights reserved.</p></div>
   </footer>
   <script src="../js/source.js"></script>
-  <script src="../js/optin.js"></script>
+  <script src="../js/optin.js?v=2"></script>
 </body>
 </html>

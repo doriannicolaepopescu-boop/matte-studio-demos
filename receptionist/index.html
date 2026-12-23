@@ -55,13 +55,14 @@
         <p class="note">First clients get 14 days free. You pay the setup only if you continue, and you can cancel at any time. We charge no VAT, because we are not VAT registered.</p>
       </div>
       <form class="form" id="optin" novalidate action="mailto:mattestudiosrl@gmail.com" method="post" enctype="text/plain"
-          data-subject="AI Receptionist" data-consent-version="receptionist-en-2026-12-23" data-ok="Not sent yet. Press send in your email app to finish. If it didn't open, write to mattestudiosrl@gmail.com."
-          data-err-website="Enter your website address, for example example.com." data-err-email="Enter a valid email address." data-err-consent="Tick the box so that we may write to you.">
+          data-subject="AI Receptionist" data-consent-version="receptionist-en-offers-2026-12-23" data-ok="Not sent yet. Press send in your email app to finish. If it didn't open, write to mattestudiosrl@gmail.com."
+          data-err-website="Enter your website address, for example example.com." data-err-email="Enter a valid email address.">
           <h2>Try it on your website</h2>
           <label class="field"><span>Your website</span><input name="website" type="text" inputmode="url" autocomplete="url" autocapitalize="none" spellcheck="false" placeholder="example.com" required></label>
           <label class="field"><span>Your email</span><input name="email" type="email" autocomplete="email" required></label>
           <label class="field"><span>What would you like?</span><select name="request"><option>A free trial</option><option>A demo made for my business</option></select></label>
-          <label class="check"><input type="checkbox" name="consent" required><span>I agree that Matte Studio SRL may contact me by email about this request and related offers. I can withdraw my consent at any time by replying STOP. Details are in the <a class="link" href="../legal/confidentialitate.html#en-form">privacy notice</a>.</span></label>
+          <label class="check"><input type="checkbox" name="offers" value="yes"><span>Optional: Matte Studio SRL may also email me offers for its services. I can withdraw my consent at any time by replying STOP.</span></label>
+          <p class="fineprint">We use your details to answer this request. You get an answer whether or not you tick the box. Details are in the <a class="link" href="../legal/confidentialitate.html#en-form">privacy notice</a>.</p>
           <button class="btn btn--signal btn--block" type="submit">Write the email</button>
           <p class="fineprint">Your request is sent only when you press send in your email app. The button opens it with everything filled in.</p>
           <p class="form__status" role="status" aria-live="polite"></p>
@@ -91,7 +92,7 @@
     <div class="wrap footer__base"><p>© 2026 MATTE STUDIO S.R.L. All rights reserved.</p></div>
   </footer>
   <script src="../js/source.js"></script>
-  <script src="../js/optin.js"></script>
+  <script src="../js/optin.js?v=2"></script>
   <script src="../widget.js" data-client="example-dental" data-mount="#demo-widget-slot" data-static="demo.json" data-demo="script" data-lang="en" async></script>
 </body>
 </html>
