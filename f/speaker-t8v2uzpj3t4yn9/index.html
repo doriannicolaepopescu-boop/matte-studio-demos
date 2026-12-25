@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#110c0a">
+<title>Concept speaker film | Matte Studio</title>
+<meta name="description" content="A self-initiated Matte Studio film for an invented speaker.">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="preload" href="instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face { font-family: "Instrument Sans"; font-weight: 400 600; font-display: swap; src: url(instrument-sans-latin-ext.woff2) format("woff2"); unicode-range: U+0100-02BA, U+0304, U+0308, U+0329, U+1E00-1E9F, U+20A0-20AB; }
+@font-face { font-family: "Instrument Sans"; font-weight: 400 600; font-display: swap; src: url(instrument-sans-latin.woff2) format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+2000-206F, U+20AC, U+2122; }
+:root { --bg: #110c0a; --ink: #fff3e6; --soft: #b9a99c; --line: #33261f; --edge: clamp(20px, 3.4vw, 56px); --bar: 80px; color-scheme: dark; }
+* { box-sizing: border-box; margin: 0; }
+html { background: var(--bg); -webkit-text-size-adjust: 100%; }
+body { color: var(--ink); font: 400 18px/1.6 "Instrument Sans", "Helvetica Neue", Arial, sans-serif; -webkit-font-smoothing: antialiased; }
+/* Everything lines up with the film, which is sized so that it fits the first screen with its caption. */
+.page { width: min(100% - 2 * var(--edge), max(640px, (100svh - var(--bar) - 88px) * 16 / 9)); margin-inline: auto; }
+header { height: var(--bar); display: flex; align-items: center; }
+header svg { display: block; height: 26px; }
+video { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: contain; background: #000; }
+.caption { display: flex; justify-content: space-between; align-items: center; gap: 24px; min-height: 88px; font-size: 16px; }
+.caption p { color: var(--soft); }
+button { flex: none; min-height: 48px; padding: 0 22px; border: 1px solid #6b5548; border-radius: 0; background: none; color: var(--ink); font: 500 16px/1 "Instrument Sans", "Helvetica Neue", Arial, sans-serif; cursor: pointer; transition: background-color .15s, color .15s; }
+@media (hover: hover) { button:hover { background: var(--ink); color: var(--bg); } }
+:focus-visible { outline: 2px solid #ff7a45; outline-offset: 4px; }
+.text { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(40px, 6vw, 104px); padding: clamp(64px, 9vw, 136px) 0 clamp(72px, 10vw, 152px); }
+h1, h2 { font-weight: 500; font-size: clamp(32px, 3.5vw, 54px); line-height: 1.08; letter-spacing: -.028em; text-wrap: balance; max-width: 11em; }
+.text p { margin-top: 28px; max-width: 33em; color: var(--soft); text-wrap: balance; }
+.text p + p { margin-top: 18px; }
+.text .credit { color: var(--ink); margin-top: 32px; }
+@media (max-width: 760px) {
+  .text { grid-template-columns: 1fr; gap: 72px; }
+}
+@media (max-width: 640px) and (orientation: portrait) {
+  :root { --bar: 68px; }
+  .page { width: calc(100% - 2 * var(--edge)); }
+  body { font-size: 17px; }
+  video { aspect-ratio: 9 / 16; }
+}
+@media (max-height: 500px) and (orientation: landscape) {
+  :root { --bar: 56px; }
+  .page { width: min(100% - 2 * var(--edge), (100svh - var(--bar) - 16px) * 16 / 9); }
+  .text { grid-template-columns: 1fr; gap: 64px; }
+}
+</style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="309 274 557 531" role="img" aria-label="Matte Studio"><g fill="#FFF3E6" fill-opacity=".74"><path d="M309 274H394L614 805H529Z"/><path d="M309 360L395 562V805H309Z"/><path d="M787 725.5H866V805H787Z"/></g><g fill="#FFF3E6"><path d="M673.5 274H758.5L593.5 672L551 570Z"/><path d="M758.5 350V805H672.5V557Z"/></g></svg>
+  </header>
+  <main>
+    <video id="film" controls muted playsinline preload="metadata" aria-label="Concept speaker film, 18 seconds">
+      <source media="(max-width: 640px) and (orientation: portrait)" src="film-tall.mp4" type="video/mp4">
+      <source src="film-wide.mp4" type="video/mp4">
+    </video>
+    <script>
+      const film = document.getElementById("film");
+      const phone = matchMedia("(max-width: 640px) and (orientation: portrait)");
+      const setPoster = () => { film.poster = phone.matches ? "poster-tall.jpg" : "poster-wide.jpg"; };
+      setPoster();
+      // Turning the phone swaps the film for the other format and carries on from the same moment.
+      phone.addEventListener("change", () => {
+        const at = film.currentTime, playing = !film.paused;
+        setPoster();
+        film.load();
+        if (at) film.addEventListener("loadedmetadata", () => { film.currentTime = at; if (playing) film.play().catch(() => {}); }, { once: true });
+      });
+    </script>
+    <div class="caption">
+      <p>Matte Studio</p>
+      <button id="sound" type="button" hidden></button>
+    </div>
+    <div class="text">
+      <section lang="en">
+        <h1>A film for a speaker that does not exist</h1>
+        <p>This is a self-initiated Matte Studio concept. The product is invented, and the film was not made for a client.</p>
+        <p>It was made with AI tools: the scene was written with help from Claude, then built and rendered in Blender. No image or video generators were used.</p>
+        <p class="credit">Art direction: Dorian&nbsp;Popescu</p>
+      </section>
+      <section lang="ro">
+        <h2>Un film pentru o&nbsp;boxă care nu există</h2>
+        <p>Este un concept propriu Matte Studio. Produsul este inventat, iar filmul nu a fost făcut pentru un client.</p>
+        <p>Este făcut cu unelte AI: scena a fost scrisă cu ajutorul lui Claude, apoi construită și randată în Blender. Nu am folosit generatoare de imagini sau de video.</p>
+        <p class="credit">Direcție artistică: Dorian&nbsp;Popescu</p>
+      </section>
+    </div>
+  </main>
+</div>
+<script>
+  const sound = document.getElementById("sound");
+  const label = () => { sound.textContent = film.muted || !film.volume ? "Unmute / Cu sunet" : "Mute / Fără sunet"; };
+  sound.addEventListener("click", () => {
+    const on = film.muted || !film.volume;
+    film.muted = !on;
+    if (on) { if (!film.volume) film.volume = 1; if (film.paused) film.play().catch(() => {}); }
+  });
+  film.addEventListener("volumechange", label);
+  label();
+  sound.hidden = false;
+</script>
+</body>
+</html>
