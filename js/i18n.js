@@ -165,9 +165,7 @@ window.I18N_EN = {
   "form.invalid": "Please fill in the highlighted fields.",
 
   "footer.tag": "A Matte Studio product. An automated front desk for businesses that are done losing customers.",
-  "footer.cui": "Company ID (CUI)",
-  "footer.reg": "Trade Register No.",
-  "footer.addr": "Registered office",
+  "footer.company": "MATTE STUDIO S.R.L., CUI 48797255, Reg. Com. J2023017343403, Romania. The registered office address is sent on request, by email.",
   "footer.vat": "Not VAT registered: no VAT charged.",
   "footer.email": "Email",
   "footer.privacy": "Privacy policy",
