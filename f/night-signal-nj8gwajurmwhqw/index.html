@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#000000">
+<title>Night Signal | Matte Studio</title>
+<meta name="description" content="Music visualizer study. Self-initiated, not client work.">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="preload" href="instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face { font-family: "Instrument Sans"; font-weight: 400 600; font-display: swap; src: url(instrument-sans-latin.woff2) format("woff2"); }
+:root { --edge: clamp(20px, 3.4vw, 56px); color-scheme: dark; }
+* { box-sizing: border-box; margin: 0; }
+html { background: #000; -webkit-text-size-adjust: 100%; }
+body { min-height: 100svh; display: grid; grid-template-columns: auto minmax(0, 26rem); justify-content: center; align-items: center; gap: clamp(32px, 5vw, 88px); padding: var(--edge); color: #f2f2f0; font: 400 18px/1.6 "Instrument Sans", "Helvetica Neue", Arial, sans-serif; -webkit-font-smoothing: antialiased; }
+video { display: block; width: min(100svh - 2 * var(--edge), 60vw, 1080px); height: auto; aspect-ratio: 1; background: #000; }
+svg { display: block; height: 26px; margin-bottom: clamp(40px, 8vh, 96px); }
+h1 { font-weight: 500; font-size: clamp(36px, 4vw, 60px); line-height: 1.05; letter-spacing: -.028em; }
+p { margin-top: 22px; color: #b4b4b0; text-wrap: pretty; }
+:focus-visible { outline: 2px solid #fff; outline-offset: 4px; }
+@media (max-width: 760px) and (orientation: portrait) {
+  body { display: block; padding: 0 0 56px; font-size: 17px; }
+  video { width: 100%; }
+  .text { padding: 32px var(--edge) 0; }
+  svg { margin-bottom: 32px; }
+}
+</style>
+</head>
+<body>
+<video controls playsinline preload="metadata" poster="poster.jpg" width="1080" height="1080" src="night-signal.mp4" aria-label="Night Signal, music visualizer, 18 seconds, with sound"></video>
+<main class="text">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="309 274 557 531" role="img" aria-label="Matte Studio"><g fill="#fff" fill-opacity=".74"><path d="M309 274H394L614 805H529Z"/><path d="M309 360L395 562V805H309Z"/><path d="M787 725.5H866V805H787Z"/></g><g fill="#fff"><path d="M673.5 274H758.5L593.5 672L551 570Z"/><path d="M758.5 350V805H672.5V557Z"/></g></svg>
+  <h1>Night Signal</h1>
+  <p>Music visualizer study. Our own artwork and music. Built in Blender and with code written with AI help. Self-initiated, not client work.</p>
+</main>
+</body>
+</html>
