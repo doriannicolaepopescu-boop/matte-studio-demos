@@ -8,6 +8,25 @@
 <meta name="robots" content="noindex,nofollow">
 <meta name="theme-color" content="#ffd056">
 <link rel="icon" href="img/semn.svg" type="image/svg+xml">
+<script>
+/* Ziua din România alege ciorba, prețul și bolul. Ceasul e citit doar aici, în pagină. Fără script rămâne textul de mai jos, care nu numește nicio zi. */
+(()=>{const C=[ // luni, marți ... sâmbătă; la fel ca în tabelul cu prețuri
+['Luni','Lu','Ciorbă de fasole','Fasole boabe, ciolan afumat, morcov, leuștean. Ceapa roșie vine crudă,\u00a0deasupra.',[13,20,26],'țelină','fasole'],
+['Marți','Ma','Ciorbă de perișoare','Carne de porc și vită, orez, morcov, ardei, borș de tărâțe, leuștean.',[14,21,27],'gluten, ou, țelină','perisoare'],
+['Miercuri','Mi','Borș de sfeclă','Sfeclă coaptă, varză, cartof, morcov, borș de tărâțe. Smântâna o punem doar dacă o ceri.',[12,18,24],'gluten, țelină; lapte, cu smântână','sfecla'],
+['Joi','Jo','Ciorbă de burtă','Burtă fiartă cinci ore, morcov, smântână, gălbenuș. Mujdei, oțet și ardei iute pe masă.',[17,25,32],'lapte, ou, țelină','burta'],
+['Vineri','Vi','Ciorbă de pește','Crap, somn, cartof, roșii, lămâie, mărar. Verificăm oasele, dar mănâncă fără grabă.',[18,27,34],'pește, gluten, țelină','peste'],
+['Sâmbătă','Sâ','Ciorbă de salată','Salată verde, omletă, slănină afumată, lapte bătut, mărar. Se face și fără slănină.',[13,20,26],'lapte, ou','salata']];
+const zi=()=>{try{return['Mon','Tue','Wed','Thu','Fri','Sat','Sun'].indexOf(new Intl.DateTimeFormat('en-US',{timeZone:'Europe/Bucharest',weekday:'short'}).format(new Date))}catch(e){return-1}};
+const z=zi(),k=z<0?2:z%6,c=C[k],bors=k===2,src=`img/${c[6]}-1300.webp`; // duminica e închis: bolul și bonul arată ciorba de luni
+const pre=(h,m)=>{const l=document.createElement('link');l.rel='preload';l.as='image';l.fetchPriority='high';l.href=h;if(m)l.media=m;document.head.append(l)};
+bors?(pre('img/azi-900.webp','(max-width:700px)'),pre('img/azi-1800.webp','(min-width:700.02px)')):pre(src);
+window.AZI={C,zi,z,k,bors,
+ bol(e){e.insertAdjacentHTML('beforebegin',bors?e.previousElementSibling.textContent:`<picture><img id="azi-bol" src="${src}" alt="Bol emailat cu ${c[2].toLowerCase()}, văzut de sus. Imagine 3D." width="1300" height="1300" fetchpriority="high"></picture>`)},
+ bon(e){const q=s=>e.parentNode.querySelector(s),a=q('.buton');a.href='#masa';if(z<0)return;
+  q('.bon-zi').textContent=z===6?'Azi, duminică, e închis. Mâine:':'Azi, '+c[0].toLowerCase();q('.bon-n').textContent=c[2];q('.bon-n').classList.toggle('lung',k===1);e.parentNode.querySelectorAll('dd').forEach((d,i)=>d.textContent=c[4][i]+' lei');
+  if(z<6){a.dataset.i=1;a.textContent=z===5?'Vezi ciorba de luni':'Vezi ciorba de mâine'}}}})()
+</script>
 <link rel="stylesheet" href="css/stil.css">
 <link rel="stylesheet" href="css/pagini.css">
 <script>document.documentElement.classList.add('js');if(!matchMedia('(prefers-reduced-motion:reduce)').matches)document.documentElement.classList.add('misca')</script>
@@ -38,17 +57,18 @@
         <li><b>Al treilea adoarme.</b></li>
       </ol>
       <div class="bol">
-        <picture><source media="(max-width:700px)" srcset="img/azi-900.webp"><img id="azi-bol" src="img/azi-1800.webp" alt="Bol emailat cu borș de sfeclă, smântână și mărar, văzut de sus. Imagine 3D." width="1800" height="1800" fetchpriority="high"></picture>
+        <noscript><picture><source media="(max-width:700px)" srcset="img/azi-900.webp"><img id="azi-bol" src="img/azi-1800.webp" alt="Bol emailat cu borș de sfeclă, smântână și mărar, văzut de sus. Imagine 3D." width="1800" height="1800" fetchpriority="high"></picture></noscript><script>AZI.bol(document.currentScript)</script>
         <canvas class="cadre" aria-hidden="true"></canvas>
         <img class="cade" src="img/marar-cade.webp" alt="" width="700" height="700">
         <canvas class="abur" aria-hidden="true"></canvas>
       </div>
       <img class="rec lingura" src="img/lingura.webp" alt="" width="900" height="900">
       <div class="bon">
-        <p class="bon-zi">Azi, miercuri</p>
+        <p class="bon-zi">Din meniul săptămânii</p>
         <p class="bon-n">Borș de sfeclă</p>
         <dl><div><dt>un polonic</dt><dd>12 lei</dd></div><div><dt>două</dt><dd>18 lei</dd></div><div><dt>trei</dt><dd>24 lei</dd></div></dl>
-        <a class="buton" href="#masa" data-i="1">Vezi ciorba de mâine</a>
+        <a class="buton" href="#preturi">Vezi toate ciorbele</a>
+        <script>AZI.bon(document.currentScript)</script>
       </div>
     </section>
     <section class="masa" id="masa" aria-labelledby="t2">
@@ -118,7 +138,7 @@
 <footer class="subsol">
   <div class="coloane">
     <div class="despre"><p class="semn">Trei Polonice</p><p>O oală de ciorbă pe zi, o singură masă și douăzeci de scaune. Totul inventat, inclusiv oala.</p></div>
-    <nav class="lista" aria-labelledby="s1"><h2 id="s1">Pe site</h2><ul><li><a href="#azi">Ciorba de azi</a></li><li><a href="#masa">Ciorbele săptămânii</a></li><li><a href="#preturi">Meniul cu prețuri</a></li><li><a href="#borcan">Acasă, la borcan</a></li><li><a href="#program">Programul</a></li><li><a href="rezerva.html">Rezervă un scaun</a></li></ul></nav>
+    <nav class="lista" aria-labelledby="s1"><h2 id="s1">Pe site</h2><ul><li><a href="#azi">Prima pagină</a></li><li><a href="#masa">Ciorbele săptămânii</a></li><li><a href="#preturi">Meniul cu prețuri</a></li><li><a href="#borcan">Acasă, la borcan</a></li><li><a href="#program">Programul</a></li><li><a href="rezerva.html">Rezervă un scaun</a></li></ul></nav>
     <div class="lista"><h2>Contact</h2><ul><li>treipolonice@example.com</li><li>Adresa ar sta aici. Nu punem una, fiindcă <span class="leg">n-ar</span> aștepta nimeni la ea.</li></ul><h2>Datele firmei</h2><p>Aici stau datele firmei tale: denumirea, codul de înregistrare și sediul.</p></div>
     <nav class="lista" aria-labelledby="s2"><h2 id="s2">Informații legale</h2><ul><li><a href="confidentialitate.html">Confidențialitate</a></li><li><a href="cookie-uri.html">Cookie-uri</a></li><li><a href="termeni.html">Termeni și condiții</a></li><li><a href="https://www.anpc.ro/" rel="noopener noreferrer">ANPC, protecția consumatorilor</a></li><li><a href="https://reclamatiisal.anpc.ro/" rel="noopener noreferrer">SAL, soluționarea litigiilor</a></li><li><a href="credite.html">Credite</a></li></ul></nav>
   </div>

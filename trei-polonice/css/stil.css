@@ -49,6 +49,7 @@ h1 span{display:block}h1 span:first-child{margin-left:.2em}h1 span+span{margin-t
 .bon:before{content:"";position:absolute;inset:-.5rem 0 auto;height:.52rem;background:conic-gradient(from 135deg at 50% 0,var(--alb) 90deg,#0000 0) 0 0/.9rem 100%;rotate:180deg}
 .bon-zi{font-weight:600}
 .bon-n{font:400 1.95rem/1.05 Shrikhand,Georgia,serif;margin:.15rem 0 .55rem}
+.bon-n.lung{font-size:1.68rem;line-height:1.22}
 .bon dl{display:flex;justify-content:space-between;border-top:2px dashed #15389a66;padding:.55rem 0 .85rem}
 .bon dd{font-weight:800;font-size:1.25rem;line-height:1.15}.bon dt{line-height:1.2}
 .buton{display:flex;align-items:center;justify-content:center;min-height:3.4rem;border-radius:.3rem;background:var(--rosu);color:#fff;font-weight:700;font-size:1.1875rem;text-decoration:none;transition:background .2s,transform .15s}
@@ -68,7 +69,7 @@ h1 span{display:block}h1 span:first-child{margin-left:.2em}h1 span+span{margin-t
 .fise article.da{visibility:visible;opacity:1;transition:opacity .3s .1s}
 .fise h3{font:400 clamp(2.6rem,5.35vw,6rem)/.94 Shrikhand,Georgia,serif;letter-spacing:-.015em;margin:.3rem 0 .9rem;text-wrap:balance}
 .fise .zi{font-weight:700;font-size:1.5rem}
-.fise h3 span,.program h2 span{white-space:nowrap}@media(min-width:701px){.fise article:last-child h3 span{white-space:normal}}.fise .ce{text-wrap:pretty;font-size:clamp(1.0625rem,1.4vw,1.5rem);line-height:1.35}
+.fise h3 span,.program h2 span{white-space:nowrap}@media(min-width:701px){.fise article.lung h3 span{white-space:normal}}.fise .ce{text-wrap:pretty;font-size:clamp(1.0625rem,1.4vw,1.5rem);line-height:1.35}
 .fise dl{display:flex;gap:1.6rem;margin-top:1.1rem}.fise dd{font-weight:800;font-size:clamp(1.6rem,2.35vw,2.6rem);line-height:1.1}.fise dt{line-height:1.25}
 .fise .al{margin-top:.9rem;font-size:1rem}
 .carma{display:flex;align-items:center;gap:.6rem}
@@ -124,11 +125,11 @@ h1 span:first-child{margin-left:.06em}h1{--ht:7.9rem;left:5.5vw;top:var(--ht);fo
 .bol{--D:min(98vw,53svh);--cx:58vw;--cy:calc(7.7rem + min(43.8vw,26svh) + var(--D)*.5)}
 .lingura{width:min(105vw,60svh);left:44vw;top:44svh;rotate:150deg}
 .bon{left:4vw;bottom:7.4rem;width:min(74vw,19rem);padding:.7rem 1rem .9rem}
-.bon-n{font-size:1.6rem;margin:0 0 .3rem}.bon dl{padding:.35rem 0 .6rem}.bon dt{font-size:1rem}.buton{min-height:3rem}
+.bon-n{font-size:1.6rem;margin:0 0 .3rem}.bon-n.lung{font-size:1.5rem;line-height:1.12}.bon dl{padding:.35rem 0 .6rem}.bon dt{font-size:1rem}.buton{min-height:3rem}
   .misca .pasi li{left:5.5vw;top:4.4rem;width:92vw;font-size:min(16vw,9.4svh);line-height:.9}
 .disc{left:50vw;top:calc(var(--by) - var(--r))}
 .fisa{left:5vw;right:5vw;width:auto;top:calc(var(--by) + var(--Db)*.80);bottom:7.3rem;padding:0;gap:.6rem;justify-content:space-between}
-.fise article:last-child h3{font-size:min(8.8vw,5.4svh)}.fise h3{font-size:min(10.6vw,5.4svh);margin:.05rem 0 .3rem}.fise .zi{font-size:1.0625rem}
+.fise article.lung h3{font-size:min(8.8vw,5.4svh)}.fise h3{font-size:min(10.6vw,5.4svh);margin:.05rem 0 .3rem}.fise .zi{font-size:1.0625rem}
 .fise .ce{font-size:1rem;line-height:1.3}.fise dl{gap:1.4rem;margin-top:.45rem}.fise dd{font-size:1.3rem}.fise dt{font-size:1rem}.fise .al{margin-top:.3rem;line-height:1.25}
 .rot{width:3rem;height:3rem}.carma{gap:.45rem}.zile button{min-width:2.3rem;padding:0}
 .preturi h2{font-size:min(9.7vw,2.9rem)}.program h2{font-size:min(7.7vw,2.6rem)}.preturi{padding:5rem 5vw 4rem}.program{padding:4.5rem 5vw 9rem}
