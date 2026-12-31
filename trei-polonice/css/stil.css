@@ -1,0 +1,143 @@
+/* Trei Polonice, directia 2. Masa vazuta de sus: musama galbena, email albastru, supa rosie. */
+@font-face{font-family:Shrikhand;src:url(../fonts/shrikhand.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Bricolage;src:url(../fonts/bricolage.woff2) format("woff2");font-weight:400 800;font-display:swap}
+:root{--galben:#ffd056;--alb:#fffdf6;--albastru:#15389a;--rosu:#c5132a;--podea:#c5132a;
+--Db:min(66svh,38vw);--bx:62vw;--by:50svh;--pat:clamp(64px,7.4vw,118px)}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;background:var(--galben)}
+body{margin:0;color:var(--albastru);font:500 1.125rem/1.45 Bricolage,Arial,sans-serif;background:var(--alb)}
+h1,h2,p,ol,dl,dd{margin:0;padding:0}ol{list-style:none}
+img,canvas{display:block}
+a{color:inherit}
+:focus-visible{outline:4px solid var(--albastru);outline-offset:3px;box-shadow:0 0 0 3px #fff,0 0 0 10px #fff}
+.ascuns{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.sari{position:fixed;left:1rem;top:-6rem;z-index:50;background:var(--albastru);color:#fff;padding:1rem 1.4rem;border-radius:2rem}.sari:focus{top:1rem}
+
+/* antet: numele si trei boluri care se umplu */
+header{position:fixed;inset:0 0 auto;z-index:20;display:flex;align-items:flex-start;gap:2rem;padding:1.5rem 3.4vw 0;pointer-events:none}
+header>*{pointer-events:auto}
+.nume{order:-1;font:400 1.75rem/1 Shrikhand,Georgia,serif;text-decoration:none;color:var(--albastru);background:var(--alb);border-radius:2rem;padding:.72rem 1.3rem .62rem;box-shadow:.25rem .3rem 0 #9a5b0040}
+.nume span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.demo{font-size:1rem;line-height:1.25;font-weight:600;max-width:21rem;color:var(--albastru);background:var(--alb);padding:.45rem .9rem;border-radius:1.2rem;margin-top:.02rem;box-shadow:.25rem .3rem 0 #9a5b0040}
+header nav{margin-left:auto;display:flex;gap:.55rem}
+header nav a{position:relative;width:6.6rem;height:6.6rem;border-radius:50%;display:grid;place-items:center;text-decoration:none;font-weight:700;font-size:1rem;color:var(--albastru);background:var(--alb);border:.42rem solid #2450c4;box-shadow:.3rem .4rem 0 #9a5b0045,inset 0 .15rem .3rem #15389a33;transition:transform .25s cubic-bezier(.2,.8,.3,1.2)}
+header nav i{position:absolute;inset:.28rem;border-radius:50%;overflow:hidden}
+header nav i:before{content:"";position:absolute;inset:0;background:var(--rosu);transform:translateY(102%);transition:transform .45s cubic-bezier(.3,.7,.2,1);border-radius:42% 46% 0 0/8% 6% 0 0}
+header nav span{position:relative;transition:color .2s}
+header nav a:hover{transform:translateY(-3px) rotate(-3deg)}header nav a:hover i:before{transform:translateY(76%)}
+header nav a:active{transform:scale(.95)}
+header nav a[aria-current]{color:#fff}header nav a[aria-current] i{background:var(--rosu);transition:background .1s .35s}header nav a[aria-current] i:before{transform:none}
+
+/* scena */
+.poveste{position:relative}
+.scena{position:relative;overflow:clip;background:var(--podea)}
+.tinta{position:absolute;top:0;left:0}
+.podea{position:absolute;inset:0;background:radial-gradient(circle at 30% 20%,#d61c33,#b90f25 70%)}
+.azi{position:relative;height:100svh;min-height:36rem;overflow:clip}
+.musama,.disc:before{background-color:#fff8e6;background-image:linear-gradient(90deg,#ffc83c 50%,#ffc83c00 50%),linear-gradient(#ffc83c 50%,#ffc83c00 50%);background-size:var(--pat) var(--pat);background-blend-mode:multiply}
+.musama{position:absolute;inset:0;background-image:radial-gradient(120% 90% at 18% 8%,#fff6,#fff0 60%),radial-gradient(120% 120% at 90% 100%,#e88a0038,#e88a0000 60%),linear-gradient(90deg,#ffc42e8c 50%,#0000 50%),linear-gradient(#ffc42e8c 50%,#0000 50%);background-size:auto,auto,var(--pat) var(--pat),var(--pat) var(--pat);background-blend-mode:normal}
+h1{position:absolute;left:3.6vw;top:14.5svh;font:400 min(15.4vw,28svh)/.86 Shrikhand,Georgia,serif;letter-spacing:-.025em;color:var(--albastru)}
+h1 span{display:block}h1 span:first-child{margin-left:.2em}h1 span+span{margin-top:.02em}
+.bol{position:absolute;width:calc(var(--D)*1.134);aspect-ratio:1;left:var(--cx);top:var(--cy);translate:-50% -50%;--D:min(86svh,51vw);--cx:72vw;--cy:56svh}
+.bol>*,.bol picture img{position:absolute;inset:0;width:100%;height:100%}
+.bol .cadre{inset:12.07%;width:75.86%;height:75.86%;border-radius:50%;opacity:0}
+.bol .abur{inset:2% 8% 14% 8%;width:84%;height:84%;pointer-events:none}
+.cade{opacity:0;pointer-events:none;will-change:transform}
+.rec{position:absolute;pointer-events:none;height:auto}
+  .lingura{width:min(54vw,88svh);left:76vw;top:37svh;rotate:158deg;will-change:transform}
+.bon{position:absolute;left:3.4vw;bottom:5svh;width:20.5rem;background:var(--alb);padding:1.15rem 1.35rem 1.35rem;box-shadow:.5rem .7rem 1.1rem #7a430052;rotate:-2deg;clip-path:polygon(-10% -10%,110% -10%,110% 120%,-10% 120%)}
+.bon:before{content:"";position:absolute;inset:-.5rem 0 auto;height:.52rem;background:conic-gradient(from 135deg at 50% 0,var(--alb) 90deg,#0000 0) 0 0/.9rem 100%;rotate:180deg}
+.bon-zi{font-weight:600}
+.bon-n{font:400 1.95rem/1.05 Shrikhand,Georgia,serif;margin:.15rem 0 .55rem}
+.bon dl{display:flex;justify-content:space-between;border-top:2px dashed #15389a66;padding:.55rem 0 .85rem}
+.bon dd{font-weight:800;font-size:1.25rem;line-height:1.15}.bon dt{line-height:1.2}
+.buton{display:flex;align-items:center;justify-content:center;min-height:3.4rem;border-radius:.3rem;background:var(--rosu);color:#fff;font-weight:700;font-size:1.1875rem;text-decoration:none;transition:background .2s,transform .15s}
+.buton:hover{background:#9d0c1f}.buton:active{transform:scale(.98)}
+.pasi{display:none}
+
+/* masa rotunda */
+.masa{position:relative;min-height:100svh;overflow:clip;color:#fff}
+.disc{--r:calc(var(--Db)*1.17);--R:calc(var(--r) + var(--Db)*.72);position:absolute;left:calc(var(--bx) + var(--r));top:var(--by);width:calc(var(--R)*2);aspect-ratio:1;translate:-50% -50%;border-radius:50%;rotate:calc(var(--a,0)*1deg);will-change:rotate;touch-action:pan-y;cursor:grab;user-select:none}
+.disc:active{cursor:grabbing}
+.disc:before{content:"";position:absolute;inset:0;border-radius:50%;background-image:linear-gradient(90deg,#ffc42e8c 50%,#0000 50%),linear-gradient(#ffc42e8c 50%,#0000 50%);background-blend-mode:normal;box-shadow:inset 0 0 0 .55rem #fffdf6,inset 0 0 0 .95rem #2450c4}
+.umbra{position:absolute;border-radius:50%;background:#5e000e66;filter:blur(18px)}
+.disc img{position:absolute;height:auto;width:calc(var(--Db)*1.134);aspect-ratio:1;left:calc(50% + cos(var(--u))*var(--r));top:calc(50% + sin(var(--u))*var(--r));translate:-50% -50%;rotate:calc(var(--a,0)*-1deg);-webkit-user-drag:none;pointer-events:none}
+.fisa{position:absolute;left:3.4vw;top:0;bottom:0;width:min(31vw,34rem);display:flex;flex-direction:column;justify-content:center;gap:1.7rem;padding:7.5rem 0 2.5rem}
+.fise{display:grid;grid-template-columns:minmax(0,1fr)}
+.fise article{grid-area:1/1;visibility:hidden;opacity:0;transition:opacity .18s,visibility 0s .18s}
+.fise article.da{visibility:visible;opacity:1;transition:opacity .3s .1s}
+.fise h3{font:400 clamp(2.6rem,5.35vw,6rem)/.94 Shrikhand,Georgia,serif;letter-spacing:-.015em;margin:.3rem 0 .9rem;text-wrap:balance}
+.fise .zi{font-weight:700;font-size:1.5rem}
+.fise h3 span,.program h2 span{white-space:nowrap}@media(min-width:701px){.fise article:last-child h3 span{white-space:normal}}.fise .ce{text-wrap:pretty;font-size:clamp(1.0625rem,1.4vw,1.5rem);line-height:1.35}
+.fise dl{display:flex;gap:1.6rem;margin-top:1.1rem}.fise dd{font-weight:800;font-size:clamp(1.6rem,2.35vw,2.6rem);line-height:1.1}.fise dt{line-height:1.25}
+.fise .al{margin-top:.9rem;font-size:1rem}
+.carma{display:flex;align-items:center;gap:.6rem}
+.rot{flex:none;width:3.5rem;height:3.5rem;border-radius:50%;border:0;background:#ffd056;color:var(--albastru);cursor:pointer;display:grid;place-items:center;transition:transform .2s,background .2s}
+.rot svg{width:1.7rem;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.rot:hover{background:#fff;transform:scale(1.07)}.rot:active{transform:scale(.94)}
+.zile{display:flex;flex:1;justify-content:space-between}
+.zile button{min-width:2.75rem;height:2.75rem;border:0;border-radius:1.4rem;background:none;color:#fff;font:700 1.0625rem/1 Bricolage,Arial,sans-serif;cursor:pointer;transition:background .15s,color .15s}
+.zile button:hover{background:#ffffff2e}.zile button:active{background:#ffffff55}
+.zile [aria-pressed=true]{background:#fff;color:var(--rosu)}
+.masa :focus-visible{outline-color:#fff;box-shadow:0 0 0 3px var(--albastru)}
+
+/* cu miscare: o singura scena lipita, derulata normal */
+.misca .poveste{height:950svh}
+.misca .scena{position:sticky;top:0;height:100svh}
+.misca .azi{position:absolute;inset:0;height:auto;min-height:0;background:none;z-index:2}
+.misca .masa{position:absolute;inset:0;min-height:0;z-index:1}
+.misca .masa.sus{z-index:3}
+.misca .azi>*{will-change:transform}
+.misca .musama{will-change:clip-path}
+.misca .pasi{display:block}
+.misca .pasi li{position:absolute;left:3.6vw;top:24svh;width:42vw;font:400 min(8vw,15svh)/.92 Shrikhand,Georgia,serif;letter-spacing:-.02em;opacity:0;visibility:hidden}
+.pasi b{font-weight:400}
+.misca .tinta{top:570svh}
+.misca .fisa{opacity:0;visibility:hidden}
+
+.preturi{padding:clamp(5rem,11vw,10rem) 3.4vw clamp(4rem,8vw,7rem);scroll-margin-top:0}
+.preturi h2,.program h2{font:400 clamp(2.9rem,8.2vw,8.4rem)/.92 Shrikhand,Georgia,serif;letter-spacing:-.02em;text-wrap:balance}
+.intro{max-width:34rem;margin:1.6rem 0 3rem;font-size:1.25rem;text-wrap:pretty}
+table{border-collapse:collapse;width:100%}
+thead th{text-align:right;font-weight:600;padding:0 0 .8rem;font-size:1.0625rem}thead th:nth-child(-n+2){text-align:left}
+tbody tr{border-top:3px solid var(--albastru)}
+tbody td,tbody th{padding:1.15rem 0;vertical-align:baseline;text-align:right;font-weight:800;font-size:1.6rem}
+tbody td:first-child{text-align:left;font-size:1.125rem;font-weight:600;width:9.5rem}
+tbody th{text-align:left;font-size:clamp(1.5rem,2.5vw,2.3rem);line-height:1.1;letter-spacing:-.01em}
+small{display:block;font-size:1.0625rem;font-weight:500;letter-spacing:0;margin-top:.35rem;line-height:1.35}
+tbody tr{transition:background .2s}tbody tr:hover{background:#ffd05655}
+.program{background:var(--galben);padding:clamp(4.5rem,9vw,8rem) 3.4vw clamp(5rem,9vw,8rem)}
+.program h2{font-size:clamp(2.6rem,6.4vw,6.4rem)}
+.program p{margin-top:1.8rem;font-size:1.375rem;font-weight:600;max-width:46rem;text-wrap:pretty}
+.program .nota{font-size:1.0625rem;font-weight:500;max-width:42rem}
+
+@media(max-width:1100px) and (min-width:701px){.demo{max-width:16rem}h1{top:22svh}.fise h3{font-size:2.9rem}.fise dl{gap:1rem}}
+@media(max-width:700px){
+:root{--Db:min(33svh,70vw);--bx:50vw;--by:calc(3.9rem + var(--Db)*.56);--pat:15.6vw}
+header{padding:.7rem 4vw 0;gap:.5rem;flex-direction:column;align-items:flex-start}
+.nume{font-size:1.3rem;padding:.72rem .95rem .62rem;flex:none;white-space:nowrap}
+.demo{font-size:1rem;line-height:1.15;border-radius:.9rem;padding:.35rem .75rem;margin:0;max-width:none;text-wrap:balance;transition:opacity .2s,visibility .2s}
+.jos .demo{opacity:0;visibility:hidden}
+header nav{position:fixed;left:0;right:0;bottom:max(.6rem,env(safe-area-inset-bottom));justify-content:center;gap:.7rem;margin:0}
+header nav a{width:6rem;height:6rem;border-width:.34rem}
+h1 span:first-child{margin-left:.06em}h1{--ht:7.9rem;left:5.5vw;top:var(--ht);font-size:min(27vw,16svh);line-height:.82}
+.bol{--D:min(98vw,53svh);--cx:58vw;--cy:calc(7.7rem + min(43.8vw,26svh) + var(--D)*.5)}
+.lingura{width:min(105vw,60svh);left:44vw;top:44svh;rotate:150deg}
+.bon{left:4vw;bottom:7.4rem;width:min(74vw,19rem);padding:.7rem 1rem .9rem}
+.bon-n{font-size:1.6rem;margin:0 0 .3rem}.bon dl{padding:.35rem 0 .6rem}.bon dt{font-size:1rem}.buton{min-height:3rem}
+  .misca .pasi li{left:5.5vw;top:4.4rem;width:92vw;font-size:min(16vw,9.4svh);line-height:.9}
+.disc{left:50vw;top:calc(var(--by) - var(--r))}
+.fisa{left:5vw;right:5vw;width:auto;top:calc(var(--by) + var(--Db)*.80);bottom:7.3rem;padding:0;gap:.6rem;justify-content:space-between}
+.fise article:last-child h3{font-size:min(8.8vw,5.4svh)}.fise h3{font-size:min(10.6vw,5.4svh);margin:.05rem 0 .3rem}.fise .zi{font-size:1.0625rem}
+.fise .ce{font-size:1rem;line-height:1.3}.fise dl{gap:1.4rem;margin-top:.45rem}.fise dd{font-size:1.3rem}.fise dt{font-size:1rem}.fise .al{margin-top:.3rem;line-height:1.25}
+.rot{width:3rem;height:3rem}.carma{gap:.45rem}.zile button{min-width:2.3rem;padding:0}
+.preturi h2{font-size:min(9.7vw,2.9rem)}.program h2{font-size:min(7.7vw,2.6rem)}.preturi{padding:5rem 5vw 4rem}.program{padding:4.5rem 5vw 9rem}
+table,tbody,tr,td,tbody th{display:block}thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+tbody tr{padding:1rem 0 1.1rem;display:grid;grid-template-columns:repeat(3,auto) 1fr;column-gap:1.5rem}
+tbody td,tbody th{padding:0;text-align:left;font-size:1.35rem;line-height:1.2}tbody td:first-child,tbody th{grid-column:1/-1;width:auto}
+tbody th{font-size:1.6rem;margin:.1rem 0 .7rem}
+td[data-n]:before{content:attr(data-n);display:block;font-size:1rem;font-weight:500}
+}
+@media(max-width:700px) and (max-height:740px){.bon dl{display:none}.bon-n{margin-bottom:.55rem}.bon{width:auto;padding:.6rem .9rem .8rem}.buton{padding:0 1.1rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
+html:not(.js) .fisa{display:none}

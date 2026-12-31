@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Ține-mi un scaun – Trei Polonice</title>
+<meta name="description" content="Formular demonstrativ pentru un scaun la masa ciorbăriei inventate Trei Polonice. Nu trimite și nu rezervă nimic.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#c5132a">
+<link rel="icon" href="img/semn.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/stil.css">
+<link rel="stylesheet" href="css/pagini.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body class="rezerva">
+<a class="sari" href="#continut">Sari la conținut</a>
+<header>
+  <p class="demo">Site demonstrativ pentru o firmă inventată, realizat de Matte Studio</p>
+  <a class="nume" href="index.html">Trei Polonice<span> ciorbărie, Brașov</span></a>
+  <nav aria-label="Paginile">
+    <a href="index.html#masa"><i></i><span>Ciorbe</span></a>
+    <a href="index.html#preturi"><i></i><span>Prețuri</span></a>
+    <a href="index.html#program"><i></i><span>Program</span></a>
+    <a href="rezerva.html" aria-current=page><i></i><span>Rezervă</span></a>
+  </nav>
+</header>
+<main id="continut" tabindex="-1">
+<h1><span>Ține-mi</span> <span>un scaun.</span></h1>
+<form method="dialog" id="formular" aria-labelledby="ft" novalidate>
+  <div class="cap"><h2 id="ft">Alege ziua, ora și locul</h2>
+  <p class="atentie"><b>Formular demonstrativ.</b> Nu rezervă și nu trimite nimic. Ce scrii rămâne în pagină până o închizi, așa că folosește un nume inventat.</p></div>
+  <fieldset class="ziua"><legend>În ce zi, adică la ce ciorbă?</legend><div class="optiuni"><label><input type="radio" name="zi" value="0" data-img="fasole" data-ciorba="Ciorbă de fasole" data-zi="Luni"><span><b>Luni</b> Ciorbă de fasole</span></label><label><input type="radio" name="zi" value="1" data-img="perisoare" data-ciorba="Ciorbă de perișoare" data-zi="Marți"><span><b>Marți</b> Ciorbă de perișoare</span></label><label><input type="radio" name="zi" value="2" checked data-img="sfecla" data-ciorba="Borș de sfeclă" data-zi="Miercuri"><span><b>Miercuri</b> Borș de sfeclă</span></label><label><input type="radio" name="zi" value="3" data-img="burta" data-ciorba="Ciorbă de burtă" data-zi="Joi"><span><b>Joi</b> Ciorbă de burtă</span></label><label><input type="radio" name="zi" value="4" data-img="peste" data-ciorba="Ciorbă de pește" data-zi="Vineri"><span><b>Vineri</b> Ciorbă de pește</span></label><label><input type="radio" name="zi" value="5" data-img="salata" data-ciorba="Ciorbă de salată" data-zi="Sâmbătă"><span><b>Sâmbătă</b> Ciorbă de salată</span></label></div></fieldset>
+  <fieldset class="ora"><legend>La ce oră?</legend><div class="optiuni"><label><input type="radio" name="ora" value="12:00"><span>12:00</span></label><label><input type="radio" name="ora" value="12:30"><span>12:30</span></label><label><input type="radio" name="ora" value="13:00" checked><span>13:00</span></label><label><input type="radio" name="ora" value="13:30"><span>13:30</span></label><label><input type="radio" name="ora" value="14:00"><span>14:00</span></label><label><input type="radio" name="ora" value="14:30"><span>14:30</span></label></div></fieldset>
+  <div class="cati"><p id="cl">Câți veniți?</p><div class="pas" role="group" aria-labelledby="cl"><button type="button" data-p="-1" aria-label="Un om mai puțin">−</button><output id="cati">2</output><button type="button" data-p="1" aria-label="Încă un om">+</button></div></div>
+  <fieldset class="tabla"><legend>Unde la masă? <span>Alege primul scaun, ceilalți stau la rând.</span></legend>
+    <div class="rotunda"><p class="spre geam">spre geam</p><div class="blat"></div><img id="bolul" src="img/sfecla-700.webp" alt="" width="700" height="700"><div class="boluri" aria-hidden="true"></div><label style="--n:0"><input type="radio" name="scaun" value="0" data-loc="la geam" aria-label="Scaunul 1, la geam"><span aria-hidden="true"><b>1</b></span></label><label style="--n:1"><input type="radio" name="scaun" value="1" data-loc="la geam" aria-label="Scaunul 2, la geam"><span aria-hidden="true"><b>2</b></span></label><label style="--n:2"><input type="radio" name="scaun" value="2" data-loc="la geam" aria-label="Scaunul 3, la geam"><span aria-hidden="true"><b>3</b></span></label><label style="--n:3"><input type="radio" name="scaun" value="3" data-loc="la geam" aria-label="Scaunul 4, la geam"><span aria-hidden="true"><b>4</b></span></label><label style="--n:4"><input type="radio" name="scaun" value="4" checked data-loc="la mijloc" aria-label="Scaunul 5, la mijloc"><span aria-hidden="true"><b>5</b></span></label><label style="--n:5"><input type="radio" name="scaun" value="5" data-loc="la mijloc" aria-label="Scaunul 6, la mijloc"><span aria-hidden="true"><b>6</b></span></label><label style="--n:6"><input type="radio" name="scaun" value="6" data-loc="la mijloc" aria-label="Scaunul 7, la mijloc"><span aria-hidden="true"><b>7</b></span></label><label style="--n:7"><input type="radio" name="scaun" value="7" data-loc="lângă oală" aria-label="Scaunul 8, lângă oală"><span aria-hidden="true"><b>8</b></span></label><label style="--n:8"><input type="radio" name="scaun" value="8" data-loc="lângă oală" aria-label="Scaunul 9, lângă oală"><span aria-hidden="true"><b>9</b></span></label><label style="--n:9"><input type="radio" name="scaun" value="9" data-loc="lângă oală" aria-label="Scaunul 10, lângă oală"><span aria-hidden="true"><b>10</b></span></label><label style="--n:10"><input type="radio" name="scaun" value="10" data-loc="lângă oală" aria-label="Scaunul 11, lângă oală"><span aria-hidden="true"><b>11</b></span></label><label style="--n:11"><input type="radio" name="scaun" value="11" data-loc="lângă oală" aria-label="Scaunul 12, lângă oală"><span aria-hidden="true"><b>12</b></span></label><label style="--n:12"><input type="radio" name="scaun" value="12" data-loc="lângă oală" aria-label="Scaunul 13, lângă oală"><span aria-hidden="true"><b>13</b></span></label><label style="--n:13"><input type="radio" name="scaun" value="13" data-loc="lângă oală" aria-label="Scaunul 14, lângă oală"><span aria-hidden="true"><b>14</b></span></label><label style="--n:14"><input type="radio" name="scaun" value="14" data-loc="la mijloc" aria-label="Scaunul 15, la mijloc"><span aria-hidden="true"><b>15</b></span></label><label style="--n:15"><input type="radio" name="scaun" value="15" data-loc="la mijloc" aria-label="Scaunul 16, la mijloc"><span aria-hidden="true"><b>16</b></span></label><label style="--n:16"><input type="radio" name="scaun" value="16" data-loc="la mijloc" aria-label="Scaunul 17, la mijloc"><span aria-hidden="true"><b>17</b></span></label><label style="--n:17"><input type="radio" name="scaun" value="17" data-loc="la geam" aria-label="Scaunul 18, la geam"><span aria-hidden="true"><b>18</b></span></label><label style="--n:18"><input type="radio" name="scaun" value="18" data-loc="la geam" aria-label="Scaunul 19, la geam"><span aria-hidden="true"><b>19</b></span></label><label style="--n:19"><input type="radio" name="scaun" value="19" data-loc="la geam" aria-label="Scaunul 20, la geam"><span aria-hidden="true"><b>20</b></span></label><p class="spre oala">spre oală</p></div>
+    <p class="ales" aria-live="polite" id="ales">Scaunele 5 și 6, la mijloc</p>
+  </fieldset>
+  <div class="camp"><label for="cine">Pe ce nume?</label><input id="cine" type="text" autocomplete="off" maxlength="40" required aria-describedby="cine-e"><p class="eroare" id="cine-e" hidden>Scrie un nume, chiar și inventat, ca să știm cui ținem scaunul.</p></div>
+  <div class="camp"><label for="nota">Ceva de știut? <span>Opțional</span></label><textarea id="nota" rows="2" maxlength="200" autocomplete="off"></textarea></div>
+  <div class="gata"><button class="buton" type="submit">Încearcă rezervarea</button><noscript><p>Fără JavaScript, butonul nu face nimic și nu se trimite nimic.</p></noscript></div>
+</form>
+<section class="proba" id="proba" hidden tabindex="-1" aria-labelledby="pt">
+  <div class="bon mare"><p class="bon-zi">Bon de probă</p><p class="bon-n" id="p-ciorba"></p><p id="p-cand"></p><p id="p-unde"></p><p class="fara">Fără valoare. Nimic nu e rezervat.</p></div>
+  <div class="spus"><h2 id="pt">Nu s-a trimis nimic și nu ai nicio rezervare.</h2>
+  <p>Formularul merge, dar ciorbăria e inventată. Am șters numele și ce ai scris. Pe un site real, aici ai primi confirmarea și ora la care te așteaptă scaunul.</p>
+  <p><button class="buton" type="button" id="iar">Încă o dată</button></p></div>
+</section>
+</main>
+<footer class="subsol">
+  <div class="coloane">
+    <div class="despre"><p class="semn">Trei Polonice</p><p>O oală de ciorbă pe zi, o singură masă și douăzeci de scaune. Totul inventat, inclusiv oala.</p></div>
+    <nav class="lista" aria-labelledby="s1"><h2 id="s1">Pe site</h2><ul><li><a href="index.html">Ciorba de azi</a></li><li><a href="index.html#masa">Ciorbele săptămânii</a></li><li><a href="index.html#preturi">Meniul cu prețuri</a></li><li><a href="index.html#borcan">Acasă, la borcan</a></li><li><a href="index.html#program">Programul</a></li><li><a href="rezerva.html">Rezervă un scaun</a></li></ul></nav>
+    <div class="lista"><h2>Contact</h2><ul><li>treipolonice@example.com</li><li>Adresa ar sta aici. Nu punem una, fiindcă <span class="leg">n-ar</span> aștepta nimeni la ea.</li></ul><h2>Datele firmei</h2><p>Aici stau datele firmei tale: denumirea, codul de înregistrare și sediul.</p></div>
+    <nav class="lista" aria-labelledby="s2"><h2 id="s2">Informații legale</h2><ul><li><a href="confidentialitate.html">Confidențialitate</a></li><li><a href="cookie-uri.html">Cookie-uri</a></li><li><a href="termeni.html">Termeni și condiții</a></li><li><a href="https://www.anpc.ro/" rel="noopener noreferrer">ANPC, protecția consumatorilor</a></li><li><a href="https://reclamatiisal.anpc.ro/" rel="noopener noreferrer">SAL, soluționarea litigiilor</a></li><li><a href="credite.html">Credite</a></li></ul></nav>
+  </div>
+  <p class="adevar">Ciorbăria, prețurile și oamenii ei nu există. Bolurile și borcanele sunt imagini 3D făcute de Matte Studio, nu fotografii cu mâncare reală.</p>
+  <p class="an">© 2026 Trei Polonice</p>
+  <p class="echipa">Created by Matte Team</p>
+</footer>
+<script src="js/subsol.js" defer></script>
+<script src="js/rezerva.js" defer></script>
+</body>
+</html>

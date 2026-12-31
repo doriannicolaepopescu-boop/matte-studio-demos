@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Trei Polonice – o oală de ciorbă pe zi</title>
+<meta name="description" content="Site demonstrativ pentru o ciorbărie inventată din Brașov: o oală pe zi, șase ciorbe pe săptămână, o singură masă.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#ffd056">
+<link rel="icon" href="img/semn.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/stil.css">
+<link rel="stylesheet" href="css/pagini.css">
+<script>document.documentElement.classList.add('js');if(!matchMedia('(prefers-reduced-motion:reduce)').matches)document.documentElement.classList.add('misca')</script>
+</head>
+<body>
+<a class="sari" href="#preturi">Sari la meniul scris</a>
+<header>
+  <p class="demo">Site demonstrativ pentru o firmă inventată, realizat de Matte Studio</p>
+  <a class="nume" href="#azi">Trei Polonice<span> ciorbărie, Brașov</span></a>
+  <nav aria-label="Paginile">
+    <a href="#masa"><i></i><span>Ciorbe</span></a>
+    <a href="#preturi"><i></i><span>Prețuri</span></a>
+    <a href="#program"><i></i><span>Program</span></a>
+    <a href="rezerva.html"><i></i><span>Rezervă</span></a>
+  </nav>
+</header>
+<main>
+<div class="poveste">
+  <span class="tinta" id="masa-loc"></span>
+  <div class="scena">
+    <div class="podea"></div>
+    <section class="azi" id="azi" aria-labelledby="t1">
+      <div class="musama"></div>
+      <h1 id="t1"><span>O oală</span> <span>pe zi.</span></h1>
+      <ol class="pasi">
+        <li><b>Primul polonic gustă.</b></li>
+        <li><b>Al doilea satură.</b></li>
+        <li><b>Al treilea adoarme.</b></li>
+      </ol>
+      <div class="bol">
+        <picture><source media="(max-width:700px)" srcset="img/azi-900.webp"><img id="azi-bol" src="img/azi-1800.webp" alt="Bol emailat cu borș de sfeclă, smântână și mărar, văzut de sus. Imagine 3D." width="1800" height="1800" fetchpriority="high"></picture>
+        <canvas class="cadre" aria-hidden="true"></canvas>
+        <img class="cade" src="img/marar-cade.webp" alt="" width="700" height="700">
+        <canvas class="abur" aria-hidden="true"></canvas>
+      </div>
+      <img class="rec lingura" src="img/lingura.webp" alt="" width="900" height="900">
+      <div class="bon">
+        <p class="bon-zi">Azi, miercuri</p>
+        <p class="bon-n">Borș de sfeclă</p>
+        <dl><div><dt>un polonic</dt><dd>12 lei</dd></div><div><dt>două</dt><dd>18 lei</dd></div><div><dt>trei</dt><dd>24 lei</dd></div></dl>
+        <a class="buton" href="#masa" data-i="1">Vezi ciorba de mâine</a>
+      </div>
+    </section>
+    <section class="masa" id="masa" aria-labelledby="t2">
+      <h2 class="ascuns" id="t2">Ciorbele săptămânii</h2>
+      <div class="disc" aria-hidden="true"></div>
+      <div class="fisa">
+        <div class="fise"></div>
+        <div class="carma" role="group" aria-label="Învârte masa: alege ziua">
+          <button class="rot" data-d="-1" aria-label="Ciorba dinainte"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg></button>
+          <div class="zile"></div>
+          <button class="rot" data-d="1" aria-label="Ciorba următoare"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button>
+        </div>
+      </div>
+      <p class="ascuns" aria-live="polite" id="spune"></p>
+    </section>
+  </div>
+</div>
+<section class="preturi" id="preturi" aria-labelledby="t3">
+  <h2 id="t3">Meniul e scurt fiindcă oala e mare.</h2>
+  <p class="intro">Fiecare zi are ciorba ei. Prețurile sunt în lei, inventate pentru demonstrație, la fel și alergenii.</p>
+  <table>
+    <thead><tr><th scope="col">Ziua</th><th scope="col">Ciorba</th><th scope="col">Un polonic</th><th scope="col">Două</th><th scope="col">Trei</th></tr></thead>
+    <tbody>
+    <tr><td>Luni</td><th scope="row">Ciorbă de fasole cu afumătură<small>Fasole boabe, ciolan afumat, morcov, țelină, ceapă, bulion, leuștean. Ceapa roșie vine crudă, separat dacă ne spui.</small><small class="al">Alergeni: țelină</small></th><td data-n="un polonic">13</td><td data-n="două">20</td><td data-n="trei">26</td></tr>
+    <tr><td>Marți</td><th scope="row">Ciorbă de perișoare<small>Carne de porc și vită, orez, ou, morcov, țelină, ardei, borș de tărâțe, leuștean.</small><small class="al">Alergeni: gluten (borș), ou, țelină</small></th><td data-n="un polonic">14</td><td data-n="două">21</td><td data-n="trei">27</td></tr>
+    <tr><td>Miercuri</td><th scope="row">Borș de sfeclă<small>Sfeclă coaptă, varză, cartof, morcov, țelină, borș de tărâțe, mărar. Smântâna o punem doar dacă o ceri.</small><small class="al">Alergeni: gluten (borș), țelină; lapte, cu smântână</small></th><td data-n="un polonic">12</td><td data-n="două">18</td><td data-n="trei">24</td></tr>
+    <tr><td>Joi</td><th scope="row">Ciorbă de burtă<small>Burtă fiartă cinci ore, os de vită, morcov, țelină, smântână, gălbenuș de ou. Mujdei, oțet și ardei iute pe masă.</small><small class="al">Alergeni: lapte, ou, țelină</small></th><td data-n="un polonic">17</td><td data-n="două">25</td><td data-n="trei">32</td></tr>
+    <tr><td>Vineri</td><th scope="row">Ciorbă de pește<small>Crap, somn, ceapă, cartof, țelină, roșii, borș de tărâțe, lămâie, mărar. Verificăm oasele, dar mănâncă fără grabă.</small><small class="al">Alergeni: pește, gluten (borș), țelină</small></th><td data-n="un polonic">18</td><td data-n="două">27</td><td data-n="trei">34</td></tr>
+    <tr><td>Sâmbătă</td><th scope="row">Ciorbă de salată cu omletă<small>Salată verde, omletă din ouă de țară, slănină afumată, lapte bătut, usturoi, mărar. Se face și fără slănină.</small><small class="al">Alergeni: lapte, ou</small></th><td data-n="un polonic">13</td><td data-n="două">20</td><td data-n="trei">26</td></tr>
+    </tbody>
+  </table>
+  <div class="langa"><section aria-label="Lângă ciorbă"><h3>Lângă ciorbă</h3><ul><li><span><b>Pâine de casă, trei felii</b> <small>Coaptă dimineața, cu maia. Conține gluten.</small></span><b class="pret">4 lei</b></li><li><span><b>Smântână</b> <small>Un castron mic, groasă de stă lingura în ea. Conține lapte.</small></span><b class="pret">5 lei</b></li><li><span><b>Ardei iuți murați</b> <small>Roșu, verde și unul galben, care e cel mai rău.</small></span><b class="pret">4 lei</b></li><li><span><b>Mămăligă cu brânză</b> <small>Pentru burtă și pește, în loc de pâine. Conține lapte.</small></span><b class="pret">11 lei</b></li></ul></section><section aria-label="De băut"><h3>De băut</h3><ul><li><span><b>Apă de la robinet, cu lămâie</b></span><b class="pret">0 lei</b></li><li><span><b>Socată, 300 ml</b></span><b class="pret">9 lei</b></li><li><span><b>Lapte bătut, 300 ml</b> <small>Conține lapte.</small></span><b class="pret">8 lei</b></li><li><span><b>Bere la halbă, 400 ml</b> <small>Conține gluten.</small></span><b class="pret">12 lei</b></li></ul></section><section aria-label="Dacă mai încape"><h3>Dacă mai încape</h3><ul><li><span><b>Plăcintă cu mere</b> <small>Conține gluten.</small></span><b class="pret">12 lei</b></li><li><span><b>Orez cu lapte și scorțișoară</b> <small>Conține lapte.</small></span><b class="pret">10 lei</b></li><li><span><b>Cafea la ibric</b></span><b class="pret">8 lei</b></li></ul></section></div>
+</section>
+<section class="borcan" id="borcan" aria-labelledby="t5">
+  <div class="spune">
+    <h2 id="t5"><span>Ia-o acasă</span> <span>la borcan.</span></h2>
+    <p>Un litru de ciorbă, închis fierbinte. Dai cinci lei garanție pe borcan și îi primești înapoi când îl aduci. Spălat, te rugăm.</p>
+    <div class="socoteala">
+      <fieldset><legend>Din ce zi?</legend><div class="zile"><label><input type="radio" name="borcan-zi" value="36" data-c="ciorbă de fasole" data-e="fasole" aria-label="Luni: ciorbă de fasole, 36 lei litrul"><span aria-hidden="true">Lu</span></label><label><input type="radio" name="borcan-zi" value="38" data-c="ciorbă de perișoare" data-e="perișoare" aria-label="Marți: ciorbă de perișoare, 38 lei litrul"><span aria-hidden="true">Ma</span></label><label><input type="radio" name="borcan-zi" value="32" data-c="borș de sfeclă" data-e="sfeclă" aria-label="Miercuri: borș de sfeclă, 32 lei litrul"><span aria-hidden="true">Mi</span></label><label><input type="radio" name="borcan-zi" value="44" data-c="ciorbă de burtă" data-e="burtă" checked aria-label="Joi: ciorbă de burtă, 44 lei litrul"><span aria-hidden="true">Jo</span></label><label><input type="radio" name="borcan-zi" value="48" data-c="ciorbă de pește" data-e="pește" aria-label="Vineri: ciorbă de pește, 48 lei litrul"><span aria-hidden="true">Vi</span></label><label><input type="radio" name="borcan-zi" value="36" data-c="ciorbă de salată" data-e="salată" aria-label="Sâmbătă: ciorbă de salată, 36 lei litrul"><span aria-hidden="true">Sâ</span></label></div></fieldset>
+      <div class="cati"><p id="bl">Câți sunteți la masă?</p><div class="pas" role="group" aria-labelledby="bl"><button type="button" data-p="-1" aria-label="Un om mai puțin">−</button><output id="b-om">6</output><button type="button" data-p="1" aria-label="Încă un om">+</button></div></div>
+      <p class="total" aria-live="polite"><b id="b-tot">3 borcane, 132 lei</b> <span id="b-gar">și 15 lei garanție, pe care o iei înapoi.</span></p>
+      <p class="mic">Am socotit jumătate de litru de om. E doar un calcul pe pagină, nu o comandă.</p>
+    </div>
+  </div>
+  <div class="raft" aria-hidden="true"></div>
+  <ol class="sfaturi">
+    <li><h3>Foc mic, fără capac</h3><p>Ciorba cu smântână nu trebuie să clocotească, doar să scoată abur. Altfel se taie.</p></li>
+    <li><h3>Leușteanul, la urmă</h3><p>Îl punem separat, într-un pliculeț. Intră în oală după ce ai stins focul.</p></li>
+    <li><h3>Trei zile la frigider</h3><p>A doua zi e mai bună. A patra zi nu mai răspundem noi.</p></li>
+    <li><h3>Nu livrăm</h3><p>O ciorbă plimbată pe trotinetă ajunge sos. Borcanele se iau de la tejghea, între 11:30 și 15:00.</p></li>
+  </ol>
+</section>
+<section class="program" id="program" aria-labelledby="t4">
+  <h2 id="t4"><span>Deschidem la 11:30.</span> <span>Închidem când</span> se golește oala.</h2>
+  <dl class="ore"><div><dt>Luni – vineri</dt><dd>11:30 – 16:00</dd></div><div><dt>Sâmbătă</dt><dd>11:30 – 15:00</dd></div><div><dt>Duminică</dt><dd>spălăm oalele</dd></div></dl>
+  <div class="doua">
+    <div class="loc"><h3>O singură masă, douăzeci de scaune</h3><p>Stai lângă cine s-a nimerit. Dacă vrei liniște, ia partea dinspre geam. Dacă vrei supliment, ia partea dinspre oală.</p><p>Suntem într-un colț inventat de Brașov, la doi pași de o piață care există doar pe pagina asta. De acolo luăm leușteanul.</p><a class="buton" href="rezerva.html">Rezervă un scaun</a></div>
+    <div class="coada"><h3>Întrebări de la coadă</h3>
+      <details><summary>Pot veni cu cățelul?</summary><p>Da, la partea dinspre geam. Primește apă, nu os.</p></details>
+      <details><summary>Aveți ceva fără carne?</summary><p>Miercuri, borșul de sfeclă. Sâmbătă, ciorba de salată se face și fără slănină, dacă ne spui înainte să ajungă polonicul în oală.</p></details>
+      <details><summary>Se poate fără gluten?</summary><p>Borșul nostru e din tărâțe de grâu, deci marți, miercuri și vineri nu. Fasolea, burta și ciorba de salată nu au gluten, dar se gătesc în aceeași bucătărie cu pâinea.</p></details>
+      <details><summary>Dacă vin la patru fără zece?</summary><p>Primești ce a rămas, la prețul de un polonic. Uneori e fundul oalei, adică partea cea mai bună.</p></details>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="subsol">
+  <div class="coloane">
+    <div class="despre"><p class="semn">Trei Polonice</p><p>O oală de ciorbă pe zi, o singură masă și douăzeci de scaune. Totul inventat, inclusiv oala.</p></div>
+    <nav class="lista" aria-labelledby="s1"><h2 id="s1">Pe site</h2><ul><li><a href="#azi">Ciorba de azi</a></li><li><a href="#masa">Ciorbele săptămânii</a></li><li><a href="#preturi">Meniul cu prețuri</a></li><li><a href="#borcan">Acasă, la borcan</a></li><li><a href="#program">Programul</a></li><li><a href="rezerva.html">Rezervă un scaun</a></li></ul></nav>
+    <div class="lista"><h2>Contact</h2><ul><li>treipolonice@example.com</li><li>Adresa ar sta aici. Nu punem una, fiindcă <span class="leg">n-ar</span> aștepta nimeni la ea.</li></ul><h2>Datele firmei</h2><p>Aici stau datele firmei tale: denumirea, codul de înregistrare și sediul.</p></div>
+    <nav class="lista" aria-labelledby="s2"><h2 id="s2">Informații legale</h2><ul><li><a href="confidentialitate.html">Confidențialitate</a></li><li><a href="cookie-uri.html">Cookie-uri</a></li><li><a href="termeni.html">Termeni și condiții</a></li><li><a href="https://www.anpc.ro/" rel="noopener noreferrer">ANPC, protecția consumatorilor</a></li><li><a href="https://reclamatiisal.anpc.ro/" rel="noopener noreferrer">SAL, soluționarea litigiilor</a></li><li><a href="credite.html">Credite</a></li></ul></nav>
+  </div>
+  <p class="adevar">Ciorbăria, prețurile și oamenii ei nu există. Bolurile și borcanele sunt imagini 3D făcute de Matte Studio, nu fotografii cu mâncare reală.</p>
+  <p class="an">© 2026 Trei Polonice</p>
+  <p class="echipa">Created by Matte Team</p>
+</footer>
+<script src="js/subsol.js" defer></script>
+<script src="js/borcan.js" defer></script>
+<script src="js/masa.js" onerror="document.documentElement.classList.remove('js','misca')"></script>
+</body>
+</html>
