@@ -42,12 +42,21 @@
     .reel .work__head { grid-template-columns: 1fr; margin: 0; }
     figure { margin: 0; } figcaption { margin-top: 12px; font-size: 15px; line-height: 1.5; }
     .ask { border-top: 1px solid var(--line); padding: clamp(48px, 7vw, 88px) 0; }
-    .ask p { font-family: var(--serif); font-size: clamp(30px, 4.4vw, 50px); line-height: 1.12; overflow-wrap: anywhere; }
+    .ask h2 { font-family: var(--serif); font-size: clamp(32px, 4.4vw, 52px); line-height: 1.04; letter-spacing: -.01em; text-wrap: balance; }
+    .ask__grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px 56px; margin: 36px 0 clamp(36px, 5vw, 56px); }
+    .ask__mail { font-family: var(--serif); font-size: clamp(30px, 3.8vw, 46px); line-height: 1.12; overflow-wrap: anywhere; }
+    .ask__mail, .ask__brief { -webkit-user-select: all; user-select: all; }
+    .ask__brief { margin: 16px 0 0; padding: 18px 20px; border: 1px solid var(--line); font: 400 17px/1.8 var(--sans); white-space: pre-wrap; }
+    .ask__acts { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 20px; } .ask__acts [hidden] { display: none; }
+    .ask .btn--ghost:not(:hover) { background: transparent; } @media (hover: none) { .ask .btn--ghost:hover { background: transparent; color: var(--ink); } }
+    .ask__say { min-height: 1.5em; margin-top: 10px; font-size: 15px; line-height: 1.5; } .ask__say:empty { visibility: hidden; }
+    .ask__note { margin-top: 10px; font-size: 15px; line-height: 1.5; color: var(--muted); }
+    .ask__audit { max-width: 38em; } .ask__audit a { font-weight: 600; text-underline-offset: .2em; }
     .foot { background: var(--ink); color: var(--paper); padding: 34px 0; font-size: 15px; }
     .foot .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 18px 48px; }
     .foot p { max-width: 44em; } .foot nav { display: flex; flex-wrap: wrap; gap: 8px 22px; }
     @media (max-width: 760px) {
-      .work__head, .reel, .grid { grid-template-columns: 1fr; } .work__head { margin-bottom: 26px; }
+      .work__head, .reel, .grid, .ask__grid { grid-template-columns: 1fr; } .work__head { margin-bottom: 26px; }
       .wide { display: none; }
       .swipe, .tall { overflow-x: auto; margin: 0 calc(-1 * var(--pad)); padding: 0 var(--pad) 10px; }
       .swipe { display: flex; gap: 12px; scroll-snap-type: x mandatory; scroll-padding-left: var(--pad); }
@@ -58,7 +67,7 @@
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
-  <header class="wrap top"><a class="home" href="../">Matte Studio</a><a href="mailto:mattestudiosrl@gmail.com">Email us</a></header>
+  <header class="wrap top"><a class="home" href="../">Matte Studio</a><a href="#contact">Contact us</a></header>
   <main id="main">
     <div class="wrap intro"><h1>Seven pieces, made by us</h1><p>Design, copy, motion and video. This is concept work: the brands are invented, and we used AI tools to make it.</p></div>
     <section class="work" aria-labelledby="showreel"><div class="wrap"><div class="work__head"><h2 id="showreel">Showreel: 36 seconds</h2><div><p class="work__label">Concept and practice work, not client work, made with AI tools</p><p>3D product film, logo animation, brand design and social motion. Miez, Lut and Spiță are invented businesses. Mărțișor is our own product, shown as a 3D render. The music was made for this reel.</p><p class="work__role">Art direction, motion design and sound</p></div></div><video controls playsinline preload="none" poster="media/8-showreel-poster.webp" width="1920" height="1080" aria-labelledby="showreel"><source src="media/8-showreel.mp4" type="video/mp4"></video></div></section>
@@ -70,11 +79,62 @@
     <section class="work" aria-labelledby="reel"><div class="wrap"><div class="reel"><div class="work__head"><h2 id="reel">Coffee reel: 5 minutes cut to 26 s</h2><div><p class="work__label">Concept work, our own example, made with AI tools</p><p>Practice edit, not client work. A 5-minute video cut to a 26-second vertical reel. AI-assisted.</p><p class="work__role">Video editing, colour and captions</p></div></div><figure><video controls playsinline preload="none" poster="media/6-moka-poster.webp" width="720" height="1280" aria-labelledby="reel"><source src="media/6-moka-reel.mp4" type="video/mp4"></video><figcaption>Footage: <a href="https://www.youtube.com/watch?v=cEo86BFOlIg" rel="noopener">Brew Coffee for Two with Moka Alessi and Peugeot Bresil Mill</a>, by Shokuiku Cuisine, <a href="https://creativecommons.org/licenses/by/3.0/" rel="noopener">CC BY 3.0</a>. Recut, cropped, regraded, captions added.</figcaption></figure></div></div></section>
     <section class="work" aria-labelledby="martisor"><div class="wrap"><div class="work__head"><h2 id="martisor">Mărțișor: 3D product film (exercise)</h2><div><p class="work__label">Concept work, our own example, made with AI tools. 3D render, not filmed footage.</p></div></div><video controls playsinline preload="none" poster="media/7-martisor-poster.webp" width="1920" height="1080" aria-labelledby="martisor"><source src="media/7-martisor-product.mp4" type="video/mp4"></video></div></section>
     <section class="work" aria-labelledby="director"><div class="wrap"><div class="work__head director"><h2 id="director">Our Art Director | Senior Motion Designer</h2><div><p>Selected projects he has worked on, in his roles as a designer, not as Matte Studio clients:</p><ul><li><a href="https://www.behance.net/gallery/162686401/ING-3D-Digital-OOH" rel="noopener">ING 3D Digital OOH</a></li><li><a href="https://www.behance.net/gallery/162674235/2021-Eclipse-Durex-Intense" rel="noopener">2021 Eclipse - Durex Intense</a></li><li><a href="https://www.behance.net/gallery/162680453/Nurofen-Patch" rel="noopener">Nurofen Patch</a></li></ul><p class="work__role">Brands: ING, Durex, Nurofen</p></div></div></div></section>
-    <section class="ask"><div class="wrap"><p>Have a job like one of these? Write to <a href="mailto:mattestudiosrl@gmail.com">mattestudiosrl@gmail.com</a></p></div></section>
+    <section class="ask" id="contact" aria-labelledby="contact-title"><div class="wrap">
+      <h2 id="contact-title">Have a job like one of these? Write to us</h2>
+      <div class="ask__grid">
+        <div>
+          <p class="work__label">Our email address</p>
+          <p class="ask__mail" id="contact-mail">mattestudiosrl@gmail.com</p>
+          <div class="ask__acts"><button type="button" class="btn btn--ghost" data-copy="contact-mail" data-name="address" hidden>Copy address</button></div>
+          <p class="ask__say" role="status"></p>
+        </div>
+        <div>
+          <p class="work__label">A short brief</p>
+          <p>Fill in what you know. The rest can stay empty.</p>
+          <pre class="ask__brief" id="contact-brief">What I need: 
+Link or product: 
+Deadline: 
+Budget: </pre>
+          <div class="ask__acts"><a class="btn btn--ink" href="mailto:mattestudiosrl@gmail.com?subject=A%20job%20for%20Matte%20Studio&amp;body=What%20I%20need%3A%20%0D%0ALink%20or%20product%3A%20%0D%0ADeadline%3A%20%0D%0ABudget%3A%20">Write the email</a><button type="button" class="btn btn--ghost" data-copy="contact-brief" data-name="brief" hidden>Copy brief</button></div>
+          <p class="ask__say" role="status"></p>
+          <p class="ask__note">&ldquo;Write the email&rdquo; opens your email app with this brief filled in. If nothing opens, copy the address and the brief into your usual email.</p>
+        </div>
+      </div>
+      <p class="ask__audit"><a href="../audit/">Free website audit</a>: we go through your site the way a customer would, on a phone and on a computer, and email you what we would fix first.</p>
+    </div></section>
   </main>
   <footer class="foot"><div class="wrap">
-    <p>MATTE STUDIO S.R.L., CUI 48797255, Reg. Com. J2023017343403, Romania. The registered office address is sent on request, by email. <a href="mailto:mattestudiosrl@gmail.com">mattestudiosrl@gmail.com</a></p>
+    <p>MATTE STUDIO S.R.L., CUI 48797255, Reg. Com. J2023017343403, Romania. The registered office address is sent on request, by email. mattestudiosrl@gmail.com. <a href="#contact">Contact us</a></p>
     <nav aria-label="Legal"><a href="../legal/confidentialitate.html">Privacy</a><a href="../legal/termeni.html#en">Terms</a></nav>
   </div></footer>
+  <script>
+    // Copy buttons in the contact section. Without JavaScript they stay hidden; the address and the brief can still be selected by hand.
+    document.querySelectorAll("#contact [data-copy]").forEach(function (button) {
+      var source = document.getElementById(button.dataset.copy), name = button.dataset.name;
+      var say = button.closest("#contact .ask__grid > div").querySelector("[role=status]"), timer;
+      function done(ok) {
+        clearTimeout(timer);
+        say.textContent = "";
+        timer = setTimeout(function () {
+          say.textContent = ok ? "The " + name + " is copied." : "Your browser blocked the copy. The " + name + " is selected, so you can copy it yourself.";
+          if (ok) timer = setTimeout(function () { say.textContent = ""; }, 5000);
+        }, 60);
+      }
+      function bySelection() {
+        var range = document.createRange(), selection = getSelection(), ok = false;
+        range.selectNodeContents(source);
+        selection.removeAllRanges();
+        selection.addRange(range);
+        try { ok = document.execCommand("copy"); } catch (e) { /* the text stays selected */ }
+        if (ok) selection.removeAllRanges();
+        done(ok);
+      }
+      button.hidden = false;
+      button.addEventListener("click", function () {
+        if (!navigator.clipboard || !navigator.clipboard.writeText) return bySelection();
+        navigator.clipboard.writeText(source.textContent).then(function () { done(true); }, bySelection);
+      });
+    });
+  </script>
 </body>
 </html>
