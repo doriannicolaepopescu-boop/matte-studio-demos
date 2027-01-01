@@ -43,7 +43,8 @@
         <p class="note">You get a short written list, most important problem first. It is free and you don't have to buy anything.</p>
       </div>
       <form class="form" id="optin" novalidate action="mailto:mattestudiosrl@gmail.com" method="post" enctype="text/plain"
-          data-subject="Free website audit" data-consent-version="audit-en-offers-2026-12-23" data-ok="Not sent yet. Press send in your email app to finish. If it didn't open, write to mattestudiosrl@gmail.com."
+          data-subject="Free website audit" data-consent-version="audit-en-offers-2026-12-23" data-ok="Not sent yet. If your email app opened, press send there. If it didn't, copy the address, subject and message below into any email and send it."
+          data-changed="You changed the form. Press “Write the email” again to update your request."
           data-err-website="Enter your website address, for example example.com." data-err-email="Enter a valid email address.">
           <h2>Get your audit</h2>
           <label class="field"><span>Your website</span><input name="website" type="text" inputmode="url" autocomplete="url" autocapitalize="none" spellcheck="false" placeholder="example.com" required></label>
@@ -53,6 +54,25 @@
           <button class="btn btn--signal btn--block" type="submit">Write the email</button>
           <p class="fineprint">Your request is sent only when you press send in your email app. The button opens it with everything filled in.</p>
           <p class="form__status" role="status" aria-live="polite"></p>
+          <div class="ready" hidden>
+            <h3>Your request, to copy</h3>
+            <div>
+              <p class="ready__label">To</p>
+              <p class="ready__text" id="ready-to"></p>
+              <button type="button" class="btn btn--ghost" data-copy="ready-to" data-done="The address is copied." data-refused="Your browser blocked the copy. The address is selected, so you can copy it yourself.">Copy address</button>
+              <p class="ready__say" role="status"></p>
+            </div>
+            <div>
+              <p class="ready__label">Subject</p>
+              <p class="ready__text" id="ready-subject"></p>
+            </div>
+            <div>
+              <p class="ready__label">Message</p>
+              <pre class="ready__text ready__text--message" id="ready-message"></pre>
+              <button type="button" class="btn btn--ghost" data-copy="ready-message" data-done="The message is copied. Paste it into an email to send it." data-refused="Your browser blocked the copy. The message is selected, so you can copy it yourself.">Copy message</button>
+              <p class="ready__say" role="status"></p>
+            </div>
+          </div>
         </form>
     </div></section>
   </main>
@@ -76,6 +96,6 @@
     <div class="wrap footer__base"><p>© 2026 MATTE STUDIO S.R.L. All rights reserved.</p></div>
   </footer>
   <script src="../js/source.js"></script>
-  <script src="../js/optin.js?v=2"></script>
+  <script src="../js/optin.js?v=3"></script>
 </body>
 </html>

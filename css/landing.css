@@ -15,6 +15,19 @@
 .lp .form .check { font-size: 15px; line-height: 1.5; }
 .lp .form .check input { width: 20px; height: 20px; margin-top: 1px; }
 .lp .demo__slot[data-state="live"] { height: 540px; }
+.lp .form__status.is-ok { color: var(--ink); } /* "Not sent yet" must not look like a success */
+.ready { display: grid; gap: 24px; min-width: 0; padding-top: 24px; border-top: 1px solid var(--line); }
+.ready[hidden] { display: none; }
+.ready > div { min-width: 0; }
+.ready h3 { font-family: var(--serif); font-size: 26px; line-height: 1.1; }
+.ready__label { font-size: 15px; font-weight: 600; }
+.ready__text { margin: 6px 0 0; font: 400 17px/1.55 var(--sans); overflow-wrap: anywhere; -webkit-user-select: all; user-select: all; }
+.ready__text--message { padding: 16px 18px; border: 1px solid var(--line); white-space: pre-wrap; }
+.ready .btn { margin-top: 14px; }
+.ready .btn--ghost:not(:hover) { background: transparent; }
+@media (hover: none) { .ready .btn--ghost:hover { background: transparent; color: var(--ink); } }
+.ready__say { min-height: 1.5em; margin-top: 10px; font-size: 15px; line-height: 1.5; }
+.ready__say:empty { visibility: hidden; }
 .facts { margin-top: 36px; border-top: 1px solid var(--ink); }
 .facts div { display: grid; grid-template-columns: 9.5em 1fr; gap: 6px 20px; padding: 15px 0; border-bottom: 1px solid var(--line); }
 .facts dt { font-weight: 600; }

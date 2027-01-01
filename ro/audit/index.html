@@ -43,7 +43,8 @@
         <p class="note">Primiți o listă scurtă, în scris, cu problema cea mai importantă prima. Este gratuit și nu trebuie să cumpărați nimic.</p>
       </div>
       <form class="form" id="optin" novalidate action="mailto:mattestudiosrl@gmail.com" method="post" enctype="text/plain"
-          data-subject="Audit gratuit pentru site" data-consent-version="audit-ro-offers-2026-12-23" data-ok="Încă nu s-a trimis. Apăsați „Trimite” în aplicația de e-mail. Dacă nu s-a deschis, scrieți la mattestudiosrl@gmail.com."
+          data-subject="Audit gratuit pentru site" data-consent-version="audit-ro-offers-2026-12-23" data-ok="Încă nu s-a trimis. Dacă s-a deschis aplicația de e-mail, apăsați „Trimite” acolo. Dacă nu, copiați adresa, subiectul și mesajul de mai jos în orice e-mail și trimiteți-l."
+          data-changed="Ați modificat formularul. Apăsați din nou „Pregătiți e-mailul” ca să actualizați cererea."
           data-err-website="Scrieți adresa site-ului, de exemplu exemplu.ro." data-err-email="Scrieți o adresă de e-mail validă.">
           <h2>Cereți auditul</h2>
           <label class="field"><span>Site-ul dumneavoastră</span><input name="website" type="text" inputmode="url" autocomplete="url" autocapitalize="none" spellcheck="false" placeholder="exemplu.ro" required></label>
@@ -53,6 +54,25 @@
           <button class="btn btn--signal btn--block" type="submit">Pregătiți e-mailul</button>
           <p class="fineprint">Cererea se trimite doar când apăsați „Trimite” în aplicația de e-mail. Butonul o deschide cu totul completat.</p>
           <p class="form__status" role="status" aria-live="polite"></p>
+          <div class="ready" hidden>
+            <h3>Cererea dumneavoastră, de copiat</h3>
+            <div>
+              <p class="ready__label">Către</p>
+              <p class="ready__text" id="ready-to"></p>
+              <button type="button" class="btn btn--ghost" data-copy="ready-to" data-done="Adresa a fost copiată." data-refused="Browserul a blocat copierea. Adresa este selectată, așa că o puteți copia dumneavoastră.">Copiați adresa</button>
+              <p class="ready__say" role="status"></p>
+            </div>
+            <div>
+              <p class="ready__label">Subiect</p>
+              <p class="ready__text" id="ready-subject"></p>
+            </div>
+            <div>
+              <p class="ready__label">Mesaj</p>
+              <pre class="ready__text ready__text--message" id="ready-message"></pre>
+              <button type="button" class="btn btn--ghost" data-copy="ready-message" data-done="Mesajul a fost copiat. Lipiți-l într-un e-mail ca să îl trimiteți." data-refused="Browserul a blocat copierea. Mesajul este selectat, așa că îl puteți copia dumneavoastră.">Copiați mesajul</button>
+              <p class="ready__say" role="status"></p>
+            </div>
+          </div>
         </form>
     </div></section>
   </main>
@@ -76,6 +96,6 @@
     <div class="wrap footer__base"><p>© 2026 MATTE STUDIO S.R.L. Toate drepturile rezervate.</p></div>
   </footer>
   <script src="../../js/source.js"></script>
-  <script src="../../js/optin.js?v=2"></script>
+  <script src="../../js/optin.js?v=3"></script>
 </body>
 </html>
