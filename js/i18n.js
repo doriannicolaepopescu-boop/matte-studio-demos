@@ -183,7 +183,6 @@ window.I18N_EN = {
   "footer.privacy": "Privacy policy",
   "footer.terms": "Terms & conditions",
   "footer.cookies": "Cookie policy",
-  "footer.sol": "EU Online Dispute Resolution",
   "footer.rights": "All rights reserved.",
   "footer.top": "Back to top ↑"
 };
