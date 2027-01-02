@@ -1,3 +1,4 @@
+/* When this file, i18n.js or css/ready.css changes, raise ?v= in index.html, so nobody runs an old cached copy. */
 (function () {
   "use strict";
 
@@ -6,6 +7,7 @@
   var RO = Object.assign({}, window.I18N_RO_EXTRA || {});
   var STORE = { lang: "ra.lang", region: "ra.region" };
   var state = { lang: "ro", region: "ro" };
+  var refreshForm = function () {}; // set by the contact form below
 
   function store(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
   function load(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
@@ -67,6 +69,7 @@
     $all(".region__btn").forEach(function (b) { b.setAttribute("aria-selected", String(b.dataset.region === state.region)); });
     $all("[data-region-only]").forEach(function (el) { el.hidden = el.dataset.regionOnly !== state.region; });
     var f = document.querySelector('#lead-form input[name="region"]'); if (f) f.value = state.region;
+    refreshForm(); // every language or region change ends here
   }
 
   function setRegion(r) {
@@ -148,43 +151,77 @@
   /* ---------- Contact form ---------- */
   var form = document.getElementById("lead-form");
   if (form) {
-    var status = form.querySelector(".form__status");
-    var setStatus = function (msg, cls) { status.textContent = msg; status.className = "form__status" + (cls ? " " + cls : ""); };
+    var status = form.querySelector(".form__status"), statusKey = "";
+    var setStatus = function (key, cls) {
+      statusKey = key;
+      status.className = "form__status" + (cls ? " " + cls : "");
+      var msg = key ? t(key) : "";
+      if (status.textContent !== msg) status.textContent = msg;
+    };
+
+    /* The finished request, shown for visitors who use webmail or have no email app. Nothing is sent from here.
+       It is hidden as soon as the form changes, so nobody copies an old version. Same block as on /audit/ and
+       /receptionist/ (js/optin.js), but written again in the new language when the visitor switches. */
+    var ready = form.querySelector(".ready");
+    var request = function () {
+      var label = function (el) { return el.closest(".field").querySelector("span").textContent.replace(/\?|\s*\(.*\)/g, "").trim(); };
+      var lines = ["name", "business", "email", "phone", "niche", "callback", "message"].map(function (n) {
+        var el = form.elements[n];
+        var v = el.tagName === "SELECT" ? el.options[el.selectedIndex].textContent : el.value.trim();
+        return v && label(el) + ": " + v;
+      }).filter(Boolean);
+      lines.push(t("price.region") + ": " + t("price." + state.region));
+      return { subject: t("brand.name") + ": " + form.elements.business.value.trim(), lines: lines };
+    };
+    var showRequest = function () {
+      var r = request();
+      document.getElementById("ready-to").textContent = CFG.formMailto;
+      document.getElementById("ready-subject").textContent = r.subject;
+      document.getElementById("ready-message").textContent = r.lines.join("\n");
+      ready.hidden = false;
+      return r;
+    };
+    var clearSays = []; // one per copy button
+    refreshForm = function () {
+      setStatus(statusKey, status.className.replace("form__status", "").trim());
+      clearSays.forEach(function (clear) { clear(); });
+      if (!ready.hidden) showRequest();
+    };
 
     form.addEventListener("submit", function (ev) {
       ev.preventDefault();
-      var ok = true;
+      var bad = null;
       $all("input[required], select[required]", form).forEach(function (el) {
         var wrap = el.closest(".field, .check");
         var valid = el.type === "checkbox" ? el.checked : el.checkValidity() && el.value.trim() !== "";
         if (wrap) wrap.classList.toggle("is-invalid", !valid);
-        if (!valid) ok = false;
+        el.setAttribute("aria-invalid", String(!valid));
+        if (!valid && !bad) bad = el;
       });
-      if (!ok) { setStatus(t("form.invalid"), "is-err"); return; }
+      if (bad) { ready.hidden = true; setStatus("form.invalid", "is-err"); bad.focus(); return; }
+
+      if (CFG.formMailto) {
+        // Static hosting (GitHub Pages): no backend, so hand the message to the visitor's email app.
+        clearSays.forEach(function (clear) { clear(); });
+        var r = showRequest();
+        setStatus("form.mailto", "is-ok");
+        location.href = "mailto:" + CFG.formMailto + "?subject=" + encodeURIComponent(r.subject) + "&body=" + encodeURIComponent(r.lines.join("\r\n"));
+        return;
+      }
 
       var data = {};
       new FormData(form).forEach(function (v, k) { data[k] = v; });
-      if (data.company_website) { setStatus(t("form.ok"), "is-ok"); form.reset(); return; } // honeypot
+      if (data.company_website) { setStatus("form.ok", "is-ok"); form.reset(); return; } // honeypot
       delete data.company_website;
       data.consent = true;
       data.page = location.href;
       data.submittedAt = new Date().toISOString();
 
-      var done = function () { setStatus(t("form.ok"), "is-ok"); form.reset(); applyLang(state.lang); };
-      var fail = function (err) { console.error("[lead]", err); setStatus(t("form.err"), "is-err"); };
-
-      if (CFG.formMailto) {
-        // Static hosting (GitHub Pages): no backend, so hand the message to the visitor's email app.
-        var lines = ["name", "business", "email", "phone", "niche", "region", "time", "message"]
-          .filter(function (k) { return data[k]; }).map(function (k) { return k + ": " + data[k]; });
-        location.href = "mailto:" + CFG.formMailto + "?subject=" + encodeURIComponent("Recepționer AI: " + (data.business || data.name || "")) +
-          "&body=" + encodeURIComponent(lines.join("\n"));
-        setStatus(t("form.mailto"), "is-ok");
-        return;
-      }
+      var done = function () { setStatus("form.ok", "is-ok"); form.reset(); applyLang(state.lang); };
+      var fail = function (err) { console.error("[lead]", err); setStatus("form.err", "is-err"); };
       if (!CFG.formEndpoint) { console.info("[lead] stub mode, payload:", data); done(); return; }
 
-      form.classList.add("is-sending"); setStatus(t("form.sending"));
+      form.classList.add("is-sending"); setStatus("form.sending");
       fetch(CFG.formEndpoint, {
         method: "POST",
         headers: { "Content-Type": "application/json", "Accept": "application/json" },
@@ -195,7 +232,37 @@
     });
 
     form.addEventListener("input", function (ev) {
-      var wrap = ev.target.closest(".is-invalid"); if (wrap) wrap.classList.remove("is-invalid");
+      var wrap = ev.target.closest(".is-invalid");
+      if (wrap) { wrap.classList.remove("is-invalid"); ev.target.removeAttribute("aria-invalid"); }
+      if (!ready.hidden) { ready.hidden = true; setStatus("form.changed"); }
+    });
+
+    // Copy buttons, the same behaviour as in js/optin.js: if the clipboard is refused, the text is selected.
+    $all("[data-copy]", ready).forEach(function (button) {
+      var source = document.getElementById(button.dataset.copy);
+      var say = button.parentNode.querySelector(".ready__say"), timer;
+      var clear = function () { clearTimeout(timer); say.textContent = ""; };
+      clearSays.push(clear);
+      function done(ok) {
+        clear();
+        timer = setTimeout(function () {
+          say.textContent = ok ? button.dataset.done : button.dataset.refused;
+          if (ok) timer = setTimeout(clear, 5000);
+        }, 60);
+      }
+      function bySelection() {
+        var range = document.createRange(), selection = getSelection(), ok = false;
+        range.selectNodeContents(source);
+        selection.removeAllRanges();
+        selection.addRange(range);
+        try { ok = document.execCommand("copy"); } catch (e) { /* the text stays selected */ }
+        if (ok) selection.removeAllRanges();
+        done(ok);
+      }
+      button.addEventListener("click", function () {
+        if (!navigator.clipboard || !navigator.clipboard.writeText) return bySelection();
+        navigator.clipboard.writeText(source.textContent).then(function () { done(true); }, bySelection);
+      });
     });
   }
 })();

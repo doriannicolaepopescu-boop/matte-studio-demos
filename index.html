@@ -13,6 +13,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/ready.css?v=1">
   <script src="js/config.js"></script>
 </head>
 <body>
@@ -324,6 +325,25 @@
           <input type="hidden" name="region" value="ro">
           <button class="btn btn--signal btn--block" type="submit" data-i18n="form.submit">Programează discuția</button>
           <p class="form__status" role="status" aria-live="polite"></p>
+          <div class="ready" hidden>
+            <h3 data-i18n="ready.title">Cererea dumneavoastră, de copiat</h3>
+            <div>
+              <p class="ready__label" data-i18n="ready.to">Către</p>
+              <p class="ready__text" id="ready-to"></p>
+              <button type="button" class="btn btn--ghost" data-copy="ready-to" data-i18n="ready.copyTo" data-i18n-attr="data-done:ready.copyToDone;data-refused:ready.copyToRefused" data-done="Adresa a fost copiată." data-refused="Browserul a blocat copierea. Adresa este selectată, așa că o puteți copia dumneavoastră.">Copiați adresa</button>
+              <p class="ready__say" role="status"></p>
+            </div>
+            <div>
+              <p class="ready__label" data-i18n="ready.subject">Subiect</p>
+              <p class="ready__text" id="ready-subject"></p>
+            </div>
+            <div>
+              <p class="ready__label" data-i18n="ready.message">Mesaj</p>
+              <pre class="ready__text ready__text--message" id="ready-message"></pre>
+              <button type="button" class="btn btn--ghost" data-copy="ready-message" data-i18n="ready.copyMsg" data-i18n-attr="data-done:ready.copyMsgDone;data-refused:ready.copyMsgRefused" data-done="Mesajul a fost copiat. Lipiți-l într-un e-mail ca să îl trimiteți." data-refused="Browserul a blocat copierea. Mesajul este selectat, așa că îl puteți copia dumneavoastră.">Copiați mesajul</button>
+              <p class="ready__say" role="status"></p>
+            </div>
+          </div>
         </form>
       </div>
     </section>
@@ -359,8 +379,8 @@
     </div>
   </footer>
 
-  <script src="js/i18n.js"></script>
+  <script src="js/i18n.js?v=2"></script>
   <script src="js/source.js"></script>
-  <script src="js/main.js"></script>
+  <script src="js/main.js?v=2"></script>
 </body>
 </html>

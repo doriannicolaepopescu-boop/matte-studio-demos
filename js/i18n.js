@@ -143,7 +143,8 @@ window.I18N_EN = {
   "contact.pt3": "14 days free for our first clients",
   "contact.audit": "Want to start with your website? <a href=\"audit/\" class=\"link\">Ask for a free audit</a>.",
 
-  "form.mailto": "Your email app should open with the message filled in. Just press send. If it doesn't, write to mattestudiosrl@gmail.com.",
+  "form.mailto": "Not sent yet. If your email app opened, press send there. If it didn't, copy the address, subject and message below into any email and send it.",
+  "form.changed": "You changed the form. Press “Book the call” again to update your request.",
   "form.name": "Name",
   "form.business": "Business",
   "form.email": "Email",
@@ -164,6 +165,17 @@ window.I18N_EN = {
   "form.err": "Something went wrong. Please try again or email us directly.",
   "form.invalid": "Please fill in the highlighted fields.",
 
+  "ready.title": "Your request, to copy",
+  "ready.to": "To",
+  "ready.subject": "Subject",
+  "ready.message": "Message",
+  "ready.copyTo": "Copy address",
+  "ready.copyToDone": "The address is copied.",
+  "ready.copyToRefused": "Your browser blocked the copy. The address is selected, so you can copy it yourself.",
+  "ready.copyMsg": "Copy message",
+  "ready.copyMsgDone": "The message is copied. Paste it into an email to send it.",
+  "ready.copyMsgRefused": "Your browser blocked the copy. The message is selected, so you can copy it yourself.",
+
   "footer.tag": "A Matte Studio product. An automated front desk for businesses that are done losing customers.",
   "footer.company": "MATTE STUDIO S.R.L., CUI 48797255, Reg. Com. J2023017343403, Romania. The registered office address is sent on request, by email.",
   "footer.vat": "Not VAT registered: no VAT charged.",
@@ -182,5 +194,6 @@ window.I18N_RO_EXTRA = {
   "form.ok": "Mulțumim! Vă contactăm în cel mult o zi lucrătoare.",
   "form.err": "Ceva n-a mers. Încercați din nou sau scrieți-ne direct pe email.",
   "form.invalid": "Vă rugăm completați câmpurile marcate.",
-  "form.mailto": "Ar trebui să se deschidă aplicația de e-mail cu mesajul completat. Apăsați doar „Trimite”. Dacă nu se deschide, scrieți-ne la mattestudiosrl@gmail.com."
+  "form.mailto": "Încă nu s-a trimis. Dacă s-a deschis aplicația de e-mail, apăsați „Trimite” acolo. Dacă nu, copiați adresa, subiectul și mesajul de mai jos în orice e-mail și trimiteți-l.",
+  "form.changed": "Ați modificat formularul. Apăsați din nou „Programează discuția” ca să actualizați cererea."
 };
